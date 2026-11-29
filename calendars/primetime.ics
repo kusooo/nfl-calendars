@@ -791,7 +791,7 @@ DTSTART:20261130T012000Z
 DTEND:20261130T045000Z
 SUMMARY:LV @ CLE
 DESCRIPTION:Las Vegas Raiders at Cleveland Browns\nWeek 12\nTV: NBC\nLine: 
- CLE -4.5\, O/U 38.5\nRecords: LV 4-7\, CLE 6-4
+ CLE -6\, O/U 37.5\nRecords: LV 4-7\, CLE 6-4
 LOCATION:Huntington Bank Field\, Cleveland\, OH
 END:VEVENT
 BEGIN:VEVENT
@@ -812,7 +812,7 @@ DTSTART:20261204T011500Z
 DTEND:20261204T044500Z
 SUMMARY:KC @ LAR
 DESCRIPTION:Kansas City Chiefs at Los Angeles Rams\nWeek 13\nTV: Prime Vide
- o\nLine: LAR -1.5\, O/U 44.5\nRecords: KC 8-3\, LAR 7-4
+ o\nLine: KC -1.5\, O/U 43.5\nRecords: KC 8-3\, LAR 7-4
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -821,8 +821,8 @@ DTSTAMP:20261208T011500Z
 DTSTART:20261208T011500Z
 DTEND:20261208T044500Z
 SUMMARY:DAL @ SEA
-DESCRIPTION:Dallas Cowboys at Seattle Seahawks\nWeek 13\nTV: ESPN\, ABC\nLi
- ne: SEA -6\, O/U 51.5\nRecords: DAL 5-7\, SEA 6-4
+DESCRIPTION:Dallas Cowboys at Seattle Seahawks\nWeek 13\nTV: ESPN\, ABC\nRe
+ cords: DAL 5-7\, SEA 6-4
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
