@@ -789,9 +789,8 @@ UID:espn-401873086@nfl-calendars
 DTSTAMP:20261130T012000Z
 DTSTART:20261130T012000Z
 DTEND:20261130T045000Z
-SUMMARY:LV @ CLE
-DESCRIPTION:Las Vegas Raiders at Cleveland Browns\nWeek 12\nTV: NBC\nRecord
- s: LV 4-7\, CLE 6-4
+SUMMARY:LV 16 @ CLE 13 (Final)
+DESCRIPTION:Las Vegas Raiders at Cleveland Browns\nWeek 12\nTV: NBC
 LOCATION:Huntington Bank Field\, Cleveland\, OH
 END:VEVENT
 BEGIN:VEVENT
