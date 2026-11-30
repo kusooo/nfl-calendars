@@ -347,9 +347,10 @@ UID:espn-401873085@nfl-calendars
 DTSTAMP:20261129T180000Z
 DTSTART:20261129T180000Z
 DTEND:20261129T213000Z
-SUMMARY:BAL @ HOU
-DESCRIPTION:Baltimore Ravens at Houston Texans\nWeek 12\nTV: CBS\nRecords: 
- BAL 4-7\, HOU 4-6
+SUMMARY:BAL 23 @ HOU 26 (Final)
+DESCRIPTION:Final: Texans 26\, Ravens 23 (W)\nTexans record: 5-6\nNext: @ P
+ ittsburgh Steelers\, Sun Dec 6\, 8:20 PM ET (NBC)\n\nBaltimore Ravens at H
+ ouston Texans\nWeek 12\nTV: CBS
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -358,8 +359,8 @@ DTSTAMP:20261207T012000Z
 DTSTART:20261207T012000Z
 DTEND:20261207T045000Z
 SUMMARY:HOU @ PIT
-DESCRIPTION:Houston Texans at Pittsburgh Steelers\nWeek 13\nTV: NBC\nRecord
- s: HOU 4-6\, PIT 7-4
+DESCRIPTION:Houston Texans at Pittsburgh Steelers\nWeek 13\nTV: NBC\nLine: 
+ HOU -3\, O/U 41.5\nRecords: HOU 5-6\, PIT 7-4
 LOCATION:Acrisure Stadium\, Pittsburgh\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +370,7 @@ DTSTART:20261213T180000Z
 DTEND:20261213T213000Z
 SUMMARY:HOU @ WSH
 DESCRIPTION:Houston Texans at Washington Commanders\nWeek 14\nTV: CBS\nReco
- rds: HOU 4-6\, WSH 4-5-1
+ rds: HOU 5-6\, WSH 5-5-1
 LOCATION:Northwest Stadium\, Landover\, MD
 END:VEVENT
 BEGIN:VEVENT
@@ -379,7 +380,7 @@ DTSTART:20261220T180000Z
 DTEND:20261220T213000Z
 SUMMARY:JAX @ HOU
 DESCRIPTION:Jacksonville Jaguars at Houston Texans\nWeek 15\nDivision game 
- (AFC South)\nTV: CBS\nRecords: JAX 7-3\, HOU 4-6
+ (AFC South)\nTV: CBS\nRecords: JAX 8-3\, HOU 5-6
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -389,7 +390,7 @@ DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
 SUMMARY:HOU @ PHI
 DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nRecords: HOU 4-6\, PHI 4-7
+ \nRecords: HOU 5-6\, PHI 4-7
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -399,7 +400,7 @@ DTSTART:20270105T011500Z
 DTEND:20270105T044500Z
 SUMMARY:HOU @ GB
 DESCRIPTION:Houston Texans at Green Bay Packers\nWeek 17\nTV: ESPN\nRecords
- : HOU 4-6\, GB 6-5
+ : HOU 5-6\, GB 6-5
 LOCATION:Lambeau Field\, Green Bay\, WI
 END:VEVENT
 BEGIN:VEVENT
@@ -409,8 +410,8 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:TEN @ HOU (time TBD)
 DESCRIPTION:Tennessee Titans at Houston Texans\nWeek 18\nFlex Game: 1/9 or 
- 1/10\nDivision game (AFC South)\nRecords: TEN 1-9\, HOU 4-6\nKickoff time 
- TBD
+ 1/10\nDivision game (AFC South)\nRecords: TEN 1-10\, HOU 5-6\nKickoff time
+  TBD
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
 END:VCALENDAR
