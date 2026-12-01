@@ -351,7 +351,7 @@ DTSTART:20261206T210500Z
 DTEND:20261207T003500Z
 SUMMARY:PHI @ ARI
 DESCRIPTION:Philadelphia Eagles at Arizona Cardinals\nWeek 13\nTV: Fox\nLin
- e: PHI -4.5\, O/U 37.5\nRecords: PHI 4-7\, ARI 3-9
+ e: PHI -4.5\, O/U 38.5\nRecords: PHI 4-7\, ARI 3-9
 LOCATION:State Farm Stadium\, Glendale\, AZ
 END:VEVENT
 BEGIN:VEVENT
@@ -360,8 +360,8 @@ DTSTAMP:20261213T180000Z
 DTSTART:20261213T180000Z
 DTEND:20261213T213000Z
 SUMMARY:IND @ PHI
-DESCRIPTION:Indianapolis Colts at Philadelphia Eagles\nWeek 14\nTV: Fox\nRe
- cords: IND 3-9\, PHI 4-7
+DESCRIPTION:Indianapolis Colts at Philadelphia Eagles\nWeek 14\nTV: Fox\nLi
+ ne: PHI -3.5\, O/U 42.5\nRecords: IND 3-9\, PHI 4-7
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
