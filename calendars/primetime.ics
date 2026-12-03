@@ -810,7 +810,7 @@ DTSTART:20261204T011500Z
 DTEND:20261204T044500Z
 SUMMARY:KC @ LAR
 DESCRIPTION:Kansas City Chiefs at Los Angeles Rams\nWeek 13\nTV: Prime Vide
- o\nLine: KC -2.5\, O/U 42.5\nRecords: KC 8-3\, LAR 7-4
+ o\nLine: KC -1.5\, O/U 42.5\nRecords: KC 8-3\, LAR 7-4
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -830,7 +830,7 @@ DTSTART:20261211T011500Z
 DTEND:20261211T044500Z
 SUMMARY:MIN @ NE
 DESCRIPTION:Minnesota Vikings at New England Patriots\nWeek 14\nTV: Prime V
- ideo\nLine: MIN -6\, O/U 39.5\nRecords: MIN 8-3\, NE 6-5
+ ideo\nLine: MIN -6.5\, O/U 39.5\nRecords: MIN 8-3\, NE 6-5
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
