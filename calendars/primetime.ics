@@ -808,9 +808,9 @@ UID:espn-401873096@nfl-calendars
 DTSTAMP:20261204T011500Z
 DTSTART:20261204T011500Z
 DTEND:20261204T044500Z
-SUMMARY:KC @ LAR
+SUMMARY:KC 17 @ LAR 10 (Final)
 DESCRIPTION:Kansas City Chiefs at Los Angeles Rams\nWeek 13\nTV: Prime Vide
- o\nLine: KC -1.5\, O/U 42.5\nRecords: KC 8-3\, LAR 7-4
+ o
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -830,7 +830,7 @@ DTSTART:20261211T011500Z
 DTEND:20261211T044500Z
 SUMMARY:MIN @ NE
 DESCRIPTION:Minnesota Vikings at New England Patriots\nWeek 14\nTV: Prime V
- ideo\nLine: MIN -6.5\, O/U 39.5\nRecords: MIN 8-3\, NE 6-5
+ ideo\nLine: MIN -6\, O/U 39.5\nRecords: MIN 8-3\, NE 6-5
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
@@ -890,7 +890,7 @@ DTSTART:20261222T011500Z
 DTEND:20261222T044500Z
 SUMMARY:NE @ KC
 DESCRIPTION:New England Patriots at Kansas City Chiefs\nWeek 15\nTV: ESPN\,
-  ABC\nRecords: NE 6-5\, KC 8-3
+  ABC\nRecords: NE 6-5\, KC 9-3
 LOCATION:Arrowhead Stadium\, Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
@@ -920,7 +920,7 @@ DTSTART:20261226T011500Z
 DTEND:20261226T044500Z
 SUMMARY:LAR @ SEA
 DESCRIPTION:Los Angeles Rams at Seattle Seahawks\nWeek 16\nDivision game (N
- FC West)\nTV: Fox\nRecords: LAR 7-4\, SEA 6-5
+ FC West)\nTV: Fox\nRecords: LAR 7-5\, SEA 6-5
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
