@@ -820,7 +820,7 @@ DTSTART:20261208T011500Z
 DTEND:20261208T044500Z
 SUMMARY:DAL @ SEA
 DESCRIPTION:Dallas Cowboys at Seattle Seahawks\nWeek 13\nTV: ESPN\, ABC\nLi
- ne: SEA -6.5\, O/U 51.5\nRecords: DAL 5-7\, SEA 6-5
+ ne: SEA -7\, O/U 51.5\nRecords: DAL 5-7\, SEA 6-5
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
@@ -830,7 +830,7 @@ DTSTART:20261211T011500Z
 DTEND:20261211T044500Z
 SUMMARY:MIN @ NE
 DESCRIPTION:Minnesota Vikings at New England Patriots\nWeek 14\nTV: Prime V
- ideo\nLine: MIN -6\, O/U 39.5\nRecords: MIN 8-3\, NE 6-5
+ ideo\nLine: MIN -6\, O/U 38.5\nRecords: MIN 8-3\, NE 6-5
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
@@ -939,8 +939,8 @@ DTSTAMP:20261229T011500Z
 DTSTART:20261229T011500Z
 DTEND:20261229T044500Z
 SUMMARY:NYG @ DET
-DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\nRecords: N
- YG 7-3-1\, DET 8-3
+DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC\nReco
+ rds: NYG 7-3-1\, DET 8-3
 LOCATION:Ford Field\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
