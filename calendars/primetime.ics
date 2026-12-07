@@ -820,7 +820,7 @@ DTSTART:20261208T011500Z
 DTEND:20261208T044500Z
 SUMMARY:DAL @ SEA
 DESCRIPTION:Dallas Cowboys at Seattle Seahawks\nWeek 13\nTV: ESPN\, ABC\nLi
- ne: SEA -6.5\, O/U 51.5\nRecords: DAL 5-7\, SEA 6-5
+ ne: SEA -6\, O/U 51.5\nRecords: DAL 5-7\, SEA 6-5
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
@@ -850,7 +850,7 @@ DTSTART:20261215T011500Z
 DTEND:20261215T044500Z
 SUMMARY:PIT @ JAX
 DESCRIPTION:Pittsburgh Steelers at Jacksonville Jaguars\nWeek 14\nTV: ESPN\
- nLine: JAX -6\, O/U 40.5\nRecords: PIT 8-4\, JAX 8-4
+ nLine: JAX -6.5\, O/U 40.5\nRecords: PIT 8-4\, JAX 8-4
 LOCATION:EverBank Stadium\, Jacksonville\, FL
 END:VEVENT
 BEGIN:VEVENT
