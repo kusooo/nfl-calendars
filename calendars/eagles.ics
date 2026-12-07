@@ -362,7 +362,7 @@ DTSTART:20261213T180000Z
 DTEND:20261213T213000Z
 SUMMARY:IND @ PHI
 DESCRIPTION:Indianapolis Colts at Philadelphia Eagles\nWeek 14\nTV: Fox\nLi
- ne: PHI -3.5\, O/U 41.5\nRecords: IND 3-9\, PHI 4-8
+ ne: PHI -3.5\, O/U 43.5\nRecords: IND 3-9\, PHI 4-8
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -382,7 +382,7 @@ DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
 SUMMARY:HOU @ PHI
 DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nRecords: HOU 5-6\, PHI 4-8
+ \nRecords: HOU 5-7\, PHI 4-8
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
