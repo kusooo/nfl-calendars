@@ -818,9 +818,8 @@ UID:espn-401873108@nfl-calendars
 DTSTAMP:20261208T011500Z
 DTSTART:20261208T011500Z
 DTEND:20261208T044500Z
-SUMMARY:DAL @ SEA
-DESCRIPTION:Dallas Cowboys at Seattle Seahawks\nWeek 13\nTV: ESPN\, ABC\nLi
- ne: SEA -6\, O/U 51.5\nRecords: DAL 5-7\, SEA 6-5
+SUMMARY:DAL 10 @ SEA 36 (Final)
+DESCRIPTION:Dallas Cowboys at Seattle Seahawks\nWeek 13\nTV: ESPN\, ABC
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
@@ -920,7 +919,7 @@ DTSTART:20261226T011500Z
 DTEND:20261226T044500Z
 SUMMARY:LAR @ SEA
 DESCRIPTION:Los Angeles Rams at Seattle Seahawks\nWeek 16\nDivision game (N
- FC West)\nTV: Fox\nRecords: LAR 7-5\, SEA 6-5
+ FC West)\nTV: Fox\nRecords: LAR 7-5\, SEA 7-5
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
@@ -930,7 +929,7 @@ DTSTART:20261228T012000Z
 DTEND:20261228T045000Z
 SUMMARY:JAX @ DAL
 DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nRecor
- ds: JAX 8-4\, DAL 5-7
+ ds: JAX 8-4\, DAL 5-8
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
