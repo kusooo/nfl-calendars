@@ -371,8 +371,8 @@ DTSTAMP:20261219T220000Z
 DTSTART:20261219T220000Z
 DTEND:20261220T013000Z
 SUMMARY:SEA @ PHI
-DESCRIPTION:Seattle Seahawks at Philadelphia Eagles\nWeek 15\nTV: Fox\nReco
- rds: SEA 7-5\, PHI 4-8
+DESCRIPTION:Seattle Seahawks at Philadelphia Eagles\nWeek 15\nTV: Fox\nLine
+ : SEA -7.5\, O/U 39.5\nRecords: SEA 7-5\, PHI 4-8
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT

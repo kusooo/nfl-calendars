@@ -381,7 +381,8 @@ DTSTART:20261220T180000Z
 DTEND:20261220T213000Z
 SUMMARY:JAX @ HOU
 DESCRIPTION:Jacksonville Jaguars at Houston Texans\nWeek 15\nDivision game 
- (AFC South)\nTV: CBS\nRecords: JAX 8-4\, HOU 5-7
+ (AFC South)\nTV: CBS\nLine: JAX -1.5\, O/U 47.5\nRecords: JAX 8-4\, HOU 5-
+ 7
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
