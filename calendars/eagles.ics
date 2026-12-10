@@ -362,7 +362,7 @@ DTSTART:20261213T180000Z
 DTEND:20261213T213000Z
 SUMMARY:IND @ PHI
 DESCRIPTION:Indianapolis Colts at Philadelphia Eagles\nWeek 14\nTV: Fox\nLi
- ne: PHI -3\, O/U 41.5\nRecords: IND 3-9\, PHI 4-8
+ ne: PHI -2.5\, O/U 41.5\nRecords: IND 3-9\, PHI 4-8
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +372,7 @@ DTSTART:20261219T220000Z
 DTEND:20261220T013000Z
 SUMMARY:SEA @ PHI
 DESCRIPTION:Seattle Seahawks at Philadelphia Eagles\nWeek 15\nTV: Fox\nLine
- : SEA -7.5\, O/U 39.5\nRecords: SEA 7-5\, PHI 4-8
+ : SEA -7.5\, O/U 40.5\nRecords: SEA 7-5\, PHI 4-8
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT

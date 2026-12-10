@@ -849,7 +849,7 @@ DTSTART:20261215T011500Z
 DTEND:20261215T044500Z
 SUMMARY:PIT @ JAX
 DESCRIPTION:Pittsburgh Steelers at Jacksonville Jaguars\nWeek 14\nTV: ESPN\
- nLine: JAX -6.5\, O/U 39.5\nRecords: PIT 8-4\, JAX 8-4
+ nLine: JAX -6.5\, O/U 38.5\nRecords: PIT 8-4\, JAX 8-4
 LOCATION:EverBank Stadium\, Jacksonville\, FL
 END:VEVENT
 BEGIN:VEVENT
@@ -869,7 +869,7 @@ DTSTART:20261220T012000Z
 DTEND:20261220T045000Z
 SUMMARY:CHI @ BUF
 DESCRIPTION:Chicago Bears at Buffalo Bills\nWeek 15\nTV: CBS\nLine: BUF -1.
- 5\, O/U 51.5\nRecords: CHI 10-2\, BUF 10-2
+ 5\, O/U 52.5\nRecords: CHI 10-2\, BUF 10-2
 LOCATION:Highmark Stadium\, Orchard Park\, NY
 END:VEVENT
 BEGIN:VEVENT
