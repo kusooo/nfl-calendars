@@ -15,6 +15,8 @@ import json
 import sys
 import time
 import unicodedata
+import urllib.error
+import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -236,7 +238,8 @@ BOXING_STATE = ROOT / "boxing.json"
 BOXING_LOOKAHEAD_DAYS = 120
 BOXING_KEEP_DAYS = 400
 BOXING_REFRESH = timedelta(hours=20)   # the free API is rate limited; refresh about once a day
-SPORTSDB_DELAY = 2.1                   # seconds between calls (free tier: 30 calls/minute)
+SPORTSDB_DELAY = 2.5                   # seconds between calls (free tier: 30 calls/minute)
+SPORTSDB_BACKOFF = 65                  # seconds to wait after "429 Too Many Requests"
 FIGHT_LENGTH = timedelta(hours=4)
 
 # A fight goes on the calendar when one of these names is in the bout, or its description
@@ -263,6 +266,31 @@ def is_big_fight(e):
     return any(_plain(n) in bout for n in BIG_NAMES) or any(k in about for k in BIG_KEYWORDS)
 
 
+def sportsdb_get(url, attempts=4):
+    """GET from TheSportsDB, waiting out its rate limit instead of burning retries on it."""
+    for attempt in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "nfl-calendars/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if attempt == attempts - 1:
+                raise RuntimeError(f"failed to fetch {url}: {e}") from e
+            if e.code == 429:
+                try:
+                    wait = int(e.headers.get("Retry-After") or SPORTSDB_BACKOFF)
+                except ValueError:
+                    wait = SPORTSDB_BACKOFF
+                print(f"boxing: rate limited, waiting {wait}s", file=sys.stderr)
+                time.sleep(min(max(wait, 5), 120))
+            else:
+                time.sleep(5 * (attempt + 1))
+        except Exception as e:  # noqa: BLE001
+            if attempt == attempts - 1:
+                raise RuntimeError(f"failed to fetch {url}: {e}") from e
+            time.sleep(5 * (attempt + 1))
+
+
 def refresh_boxing(state, force=False):
     fetched = state.get("fetched_at")
     now = datetime.now(timezone.utc)
@@ -275,7 +303,7 @@ def refresh_boxing(state, force=False):
     for offset in range(-2, BOXING_LOOKAHEAD_DAYS + 1):
         day = (today + timedelta(days=offset)).isoformat()
         try:
-            data = fetch(f"{SPORTSDB}/eventsday.php?d={day}&l={BOXING_LEAGUE}")
+            data = sportsdb_get(f"{SPORTSDB}/eventsday.php?d={day}&l={BOXING_LEAGUE}")
         except RuntimeError as err:
             failures += 1
             print(f"boxing: skipped {day}: {err}", file=sys.stderr)
