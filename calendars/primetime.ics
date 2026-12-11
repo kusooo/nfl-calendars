@@ -827,9 +827,9 @@ UID:espn-401873109@nfl-calendars
 DTSTAMP:20261211T011500Z
 DTSTART:20261211T011500Z
 DTEND:20261211T044500Z
-SUMMARY:MIN @ NE
+SUMMARY:MIN 10 @ NE 9 (Final)
 DESCRIPTION:Minnesota Vikings at New England Patriots\nWeek 14\nTV: Prime V
- ideo\nRecords: MIN 9-3\, NE 7-5
+ ideo
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
@@ -879,7 +879,7 @@ DTSTART:20261221T012000Z
 DTEND:20261221T045000Z
 SUMMARY:DET @ MIN
 DESCRIPTION:Detroit Lions at Minnesota Vikings\nWeek 15\nDivision game (NFC
-  North)\nTV: NBC\nLine: MIN -2.5\, O/U 45.5\nRecords: DET 9-3\, MIN 9-3
+  North)\nTV: NBC\nLine: MIN -2.5\, O/U 45.5\nRecords: DET 9-3\, MIN 10-3
 LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
@@ -889,7 +889,7 @@ DTSTART:20261222T011500Z
 DTEND:20261222T044500Z
 SUMMARY:NE @ KC
 DESCRIPTION:New England Patriots at Kansas City Chiefs\nWeek 15\nTV: ESPN\,
-  ABC\nLine: KC -9.5\, O/U 42.5\nRecords: NE 7-5\, KC 9-3
+  ABC\nLine: KC -8.5\, O/U 41.5\nRecords: NE 7-6\, KC 9-3
 LOCATION:Arrowhead Stadium\, Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
