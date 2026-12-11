@@ -50,6 +50,21 @@ DESCRIPTION:Start time is for the card\; the main event usually starts 2-3
 LOCATION:Chase Center\, San Francisco\, California\, United States
 END:VEVENT
 BEGIN:VEVENT
+UID:tsdb-boxing-2646698@nfl-calendars
+DTSTAMP:20261224T130000Z
+DTSTART:20261224T130000Z
+DTEND:20261224T170000Z
+SUMMARY:Jake Paul vs Cédric Doumbé
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.\n\nJake Paul returns to professional boxing against multiple-
+ time kickboxing world champion Cédric Doumbé in a Christmas Eve crossove
+ r bout in Dubai. The co-main event features a rematch between Chantelle Ca
+ meron and Mikaela Mayer for three world championships\, while former UFC s
+ tars Alistair Overeem and Jimi Manuwa meet in a heavyweight boxing contest
+ .
+LOCATION:Dubai\, United Arab Emirates
+END:VEVENT
+BEGIN:VEVENT
 UID:tsdb-boxing-2647013@nfl-calendars
 DTSTAMP:20270130T000000Z
 DTSTART:20270130T000000Z

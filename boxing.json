@@ -56,6 +56,20 @@
    "strTimestamp": "2026-12-12T12:00:00",
    "strVenue": "UMMC Arena"
   },
+  "2619169": {
+   "dateEvent": "2027-01-23",
+   "dateEventLocal": "2027-01-23",
+   "idEvent": "2619169",
+   "strCity": "Horsens",
+   "strCountry": "Denmark",
+   "strDescriptionEN": null,
+   "strEvent": "Jacob Bank vs Janibek Alimkhanuly",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-01-23T00:00:00",
+   "strVenue": "Horsens Kommune"
+  },
   "2646697": {
    "dateEvent": "2026-12-13",
    "dateEventLocal": "2026-12-12",
@@ -70,6 +84,34 @@
    "strTimestamp": "2026-12-13T00:00:00",
    "strVenue": "Cbus Super Stadium"
   },
+  "2646698": {
+   "dateEvent": "2026-12-24",
+   "dateEventLocal": "2026-12-24",
+   "idEvent": "2646698",
+   "strCity": "Dubai",
+   "strCountry": "United Arab Emirates",
+   "strDescriptionEN": "Jake Paul returns to professional boxing against multiple-time kickboxing world champion Cédric Doumbé in a Christmas Eve crossover bout in Dubai. The co-main event features a rematch between Chantelle Cameron and Mikaela Mayer for three world championships, while former UFC stars Alistair Overeem and Jimi Manuwa meet in a heavyweight boxing contest.",
+   "strEvent": "Jake Paul vs Cédric Doumbé",
+   "strPostponed": "no",
+   "strStatus": "",
+   "strTime": "13:00:00",
+   "strTimestamp": "2026-12-24T13:00:00",
+   "strVenue": ""
+  },
+  "2646737": {
+   "dateEvent": "2026-12-31",
+   "dateEventLocal": "2026-12-31",
+   "idEvent": "2646737",
+   "strCity": "OtaKu, Tokyo",
+   "strCountry": "Japan",
+   "strDescriptionEN": "Four-division world champion Kazuto Ioka headlines U-NEXT's New Year's Eve boxing event in Tokyo as he continues his career at bantamweight. The card also features an intriguing clash between undefeated fighters Daiya Kira and Juan Carlos Vargas for the vacant WBA flyweight world title, alongside former world champion Daigo Higa's comeback bout.",
+   "strEvent": "U-Next Boxing 8",
+   "strPostponed": "no",
+   "strStatus": "",
+   "strTime": "05:00:00",
+   "strTimestamp": "2026-12-31T05:00:00",
+   "strVenue": ""
+  },
   "2646738": {
    "dateEvent": "2026-12-19",
    "dateEventLocal": "2026-12-19",
@@ -83,6 +125,20 @@
    "strTime": "22:00:00",
    "strTimestamp": "2026-12-19T22:00:00",
    "strVenue": "Chase Center"
+  },
+  "2646739": {
+   "dateEvent": "2026-12-20",
+   "dateEventLocal": "2026-12-20",
+   "idEvent": "2646739",
+   "strCity": "Accra",
+   "strCountry": "Ghana",
+   "strDescriptionEN": null,
+   "strEvent": "Jarrell Miller vs Tony Yoka",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2026-12-20T00:00:00",
+   "strVenue": "The Grand Arena"
   },
   "2647012": {
    "dateEvent": "2027-01-11",
@@ -126,5 +182,6 @@
    "strTimestamp": "2027-02-27T00:00:00",
    "strVenue": "State Farm Arena"
   }
- }
+ },
+ "fetched_at": "2026-12-11T02:05:43+00:00"
 }
