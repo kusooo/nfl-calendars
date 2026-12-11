@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nfl-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Big Boxing Fights
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:tsdb-boxing-2610091@nfl-calendars
+DTSTAMP:20261211T200000Z
+DTSTART:20261211T200000Z
+DTEND:20261212T000000Z
+SUMMARY:Tyson Fury vs Anthony Joshua
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.\n\nTyson Fury and Anthony Joshua finally meet at Cardiff's Pr
+ incipality Stadium in one of the most anticipated fights in British boxing
+  history. The two former heavyweight world champions headline a blockbuste
+ r card that also features Deontay Wilder against Martin Bakole. After year
+ s of unsuccessful negotiations\, the long-awaited showdown will settle one
+  of boxing's biggest domestic rivalries.
+LOCATION:Principality Stadium\, Cardiff\, Wales\, United Kingdom
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2619168@nfl-calendars
+DTSTAMP:20261212T120000Z
+DTSTART:20261212T120000Z
+DTEND:20261212T160000Z
+SUMMARY:Dmitry Bivol vs Callum Smith
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.\n\nDmitry Bivol defends his unified WBA\, IBF and WBO light h
+ eavyweight world titles against former super middleweight champion Callum 
+ Smith in Yekaterinburg. The Russian champion faces a dangerous challenger 
+ looking to become a two-division world champion.
+LOCATION:UMMC Arena\, Ekaterinburg\, Russia
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2646738@nfl-calendars
+DTSTAMP:20261219T220000Z
+DTSTART:20261219T220000Z
+DTEND:20261220T020000Z
+SUMMARY:Devin Haney vs Liam Paro
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.\n\nUndefeated three-division world champion Devin Haney retur
+ ns to San Francisco to face Australia's Liam Paro in a WBO and IBF welterw
+ eight world title unification bout. The co-main event features former WBO 
+ welterweight champion Brian Norman Jr. against experienced contender Abel 
+ Ramos.
+LOCATION:Chase Center\, San Francisco\, California\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2647013@nfl-calendars
+DTSTAMP:20270130T000000Z
+DTSTART:20270130T000000Z
+DTEND:20270130T040000Z
+SUMMARY:Daniel Dubois vs Joseph Parker
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.
+LOCATION:Co-op Live\, Manchester\, Lancashire\, England\, United Kingdom
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2647014@nfl-calendars
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T000000Z
+DTEND:20270227T040000Z
+SUMMARY:Jaron Ennis vs Josh Kelly
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.
+LOCATION:State Farm Arena\, Atlanta\, Georgia\, United States
+END:VEVENT
+END:VCALENDAR

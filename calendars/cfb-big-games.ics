@@ -1,0 +1,683 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nfl-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Big College Football Games
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-cfb-401752677@nfl-calendars
+DTSTAMP:20250830T160000Z
+DTSTART:20250830T160000Z
+DTEND:20250830T193000Z
+SUMMARY:#1 TEX 7 @ #3 OSU 14 (Final)
+DESCRIPTION:Texas Longhorns at Ohio State Buckeyes\nWhy it's here: Top-10 m
+ atchup\nTV: Fox
+LOCATION:Ohio Stadium\, Columbus\, OH
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752671@nfl-calendars
+DTSTAMP:20250830T233000Z
+DTSTART:20250830T233000Z
+DTEND:20250831T030000Z
+SUMMARY:#9 LSU 17 @ #4 CLEM 10 (Final)
+DESCRIPTION:LSU Tigers at Clemson Tigers\nWhy it's here: Top-10 matchup\nTV
+ : ABC
+LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401754522@nfl-calendars
+DTSTAMP:20250831T233000Z
+DTSTART:20250831T233000Z
+DTEND:20250901T030000Z
+SUMMARY:#6 ND 24 @ #10 MIA 27 (Final)
+DESCRIPTION:Notre Dame Fighting Irish at Miami Hurricanes\nWhy it's here: T
+ op-10 matchup\nTV: ABC
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752842@nfl-calendars
+DTSTAMP:20250920T233000Z
+DTSTART:20250920T233000Z
+DTEND:20250921T030000Z
+SUMMARY:WASH 59 @ WSU 24 (Final)
+DESCRIPTION:Washington Huskies at Washington State Cougars\nWhy it's here: 
+ Rivalry: Apple Cup\nTV: CBS\, Paramount+
+LOCATION:Martin Stadium\, Pullman\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752736@nfl-calendars
+DTSTAMP:20251011T193000Z
+DTSTART:20251011T193000Z
+DTEND:20251011T230000Z
+SUMMARY:#6 OU 6 vs TEX 23 (Final)
+DESCRIPTION:Oklahoma Sooners at Texas Longhorns\nWhy it's here: Rivalry: Re
+ d River Rivalry\nTV: ABC
+LOCATION:Cotton Bowl\, Dallas\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752742@nfl-calendars
+DTSTAMP:20251018T193000Z
+DTSTART:20251018T193000Z
+DTEND:20251018T230000Z
+SUMMARY:#5 MISS 35 @ #9 UGA 43 (Final)
+DESCRIPTION:Ole Miss Rebels at Georgia Bulldogs\nWhy it's here: Top-10 matc
+ hup\nTV: ABC
+LOCATION:Sanford Stadium\, Athens\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752871@nfl-calendars
+DTSTAMP:20251018T233000Z
+DTSTART:20251018T233000Z
+DTEND:20251019T030000Z
+SUMMARY:#20 USC 24 @ #13 ND 34 (Final)
+DESCRIPTION:USC Trojans at Notre Dame Fighting Irish\nWhy it's here: Rivalr
+ y: USC-Notre Dame\nTV: NBC\, Peacock
+LOCATION:Notre Dame Stadium\, Notre Dame\, IN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752738@nfl-calendars
+DTSTAMP:20251018T233000Z
+DTSTART:20251018T233000Z
+DTEND:20251019T030000Z
+SUMMARY:#11 TENN 20 @ #6 ALA 37 (Final)
+DESCRIPTION:Tennessee Volunteers at Alabama Crimson Tide\nWhy it's here: Ri
+ valry: Third Saturday in October\nTV: ABC
+LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401756932@nfl-calendars
+DTSTAMP:20251025T160000Z
+DTSTART:20251025T160000Z
+DTEND:20251025T193000Z
+SUMMARY:KSU 42 @ KU 17 (Final)
+DESCRIPTION:Kansas State Wildcats at Kansas Jayhawks\nWhy it's here: Rivalr
+ y: Sunflower Showdown\nTV: TNT\, HBO Max
+LOCATION:David Booth Kansas Memorial Stadium\, Lawrence\, KS
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752882@nfl-calendars
+DTSTAMP:20251025T193000Z
+DTSTART:20251025T193000Z
+DTEND:20251025T230000Z
+SUMMARY:MINN 3 @ IOWA 41 (Final)
+DESCRIPTION:Minnesota Golden Gophers at Iowa Hawkeyes\nWhy it's here: Rival
+ ry: Floyd of Rosedale\nTV: CBS
+LOCATION:Kinnick Stadium\, Iowa City\, IA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752755@nfl-calendars
+DTSTAMP:20251101T193000Z
+DTSTART:20251101T193000Z
+DTEND:20251101T230000Z
+SUMMARY:#5 UGA 24 vs FLA 20 (Final)
+DESCRIPTION:Georgia Bulldogs at Florida Gators\nWhy it's here: Rivalry: Geo
+ rgia-Florida\nTV: ABC
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401756945@nfl-calendars
+DTSTAMP:20251108T170000Z
+DTSTART:20251108T170000Z
+DTEND:20251108T203000Z
+SUMMARY:#7 BYU 7 @ #8 TTU 29 (Final)
+DESCRIPTION:BYU Cougars at Texas Tech Red Raiders\nWhy it's here: Top-10 ma
+ tchup\nTV: ABC
+LOCATION:Galaxy Stadium\, Lubbock\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752759@nfl-calendars
+DTSTAMP:20251109T003000Z
+DTSTART:20251109T003000Z
+DTEND:20251109T040000Z
+SUMMARY:LSU 9 @ #4 ALA 20 (Final)
+DESCRIPTION:LSU Tigers at Alabama Crimson Tide\nWhy it's here: Rivalry: Ala
+ bama-LSU\nTV: ABC
+LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752766@nfl-calendars
+DTSTAMP:20251116T003000Z
+DTSTART:20251116T003000Z
+DTEND:20251116T040000Z
+SUMMARY:#10 TEX 10 @ #5 UGA 35 (Final)
+DESCRIPTION:Texas Longhorns at Georgia Bulldogs\nWhy it's here: Top-10 matc
+ hup\nTV: ABC
+LOCATION:Sanford Stadium\, Athens\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752788@nfl-calendars
+DTSTAMP:20251128T170000Z
+DTSTART:20251128T170000Z
+DTEND:20251128T203000Z
+SUMMARY:#7 MISS 38 @ MSST 19 (Final)
+DESCRIPTION:Ole Miss Rebels at Mississippi State Bulldogs\nWhy it's here: R
+ ivalry: Egg Bowl\nTV: ABC
+LOCATION:Davis Wade Stadium\, Starkville\, MS
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752786@nfl-calendars
+DTSTAMP:20251128T203000Z
+DTSTART:20251128T203000Z
+DTEND:20251129T000000Z
+SUMMARY:#4 UGA 16 vs #23 GT 9 (Final)
+DESCRIPTION:Georgia Bulldogs at Georgia Tech Yellow Jackets\nWhy it's here:
+  Rivalry: Clean\, Old-Fashioned Hate\nTV: ABC
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752792@nfl-calendars
+DTSTAMP:20251129T003000Z
+DTSTART:20251129T003000Z
+DTEND:20251129T040000Z
+SUMMARY:#3 TA&M 17 @ #16 TEX 27 (Final)
+DESCRIPTION:Texas A&M Aggies at Texas Longhorns\nWhy it's here: Rivalry: Lo
+ ne Star Showdown\nTV: ABC
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752921@nfl-calendars
+DTSTAMP:20251129T170000Z
+DTSTART:20251129T170000Z
+DTEND:20251129T203000Z
+SUMMARY:#1 OSU 27 @ #15 MICH 9 (Final)
+DESCRIPTION:Ohio State Buckeyes at Michigan Wolverines\nWhy it's here: Riva
+ lry: The Game\nTV: Fox
+LOCATION:Michigan Stadium\, Ann Arbor\, MI
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752784@nfl-calendars
+DTSTAMP:20251130T003000Z
+DTSTART:20251130T003000Z
+DTEND:20251130T040000Z
+SUMMARY:#10 ALA 27 @ AUB 20 (Final)
+DESCRIPTION:Alabama Crimson Tide at Auburn Tigers\nWhy it's here: Rivalry: 
+ Iron Bowl\nTV: ABC
+LOCATION:Jordan-Hare Stadium\, Auburn\, AL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401752919@nfl-calendars
+DTSTAMP:20251130T003000Z
+DTSTART:20251130T003000Z
+DTEND:20251130T040000Z
+SUMMARY:UCLA 10 @ #17 USC 29 (Final)
+DESCRIPTION:UCLA Bruins at USC Trojans\nWhy it's here: Rivalry: UCLA-USC\nT
+ V: NBC
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401777327@nfl-calendars
+DTSTAMP:20251206T170000Z
+DTSTART:20251206T170000Z
+DTEND:20251206T203000Z
+SUMMARY:Big 12 Championship: #11 BYU 7 vs #4 TTU 34 (Final)
+DESCRIPTION:BYU Cougars at Texas Tech Red Raiders\nWhy it's here: Big 12 Ch
+ ampionship\nTV: ABC
+LOCATION:AT&T Stadium\, Arlington\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401777351@nfl-calendars
+DTSTAMP:20251206T210000Z
+DTSTART:20251206T210000Z
+DTEND:20251207T003000Z
+SUMMARY:SEC Championship: #3 UGA 28 vs #9 ALA 7 (Final)
+DESCRIPTION:Georgia Bulldogs at Alabama Crimson Tide\nWhy it's here: Top-10
+  matchup\; SEC Championship\nTV: ABC
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401777353@nfl-calendars
+DTSTAMP:20251207T010000Z
+DTSTART:20251207T010000Z
+DTEND:20251207T043000Z
+SUMMARY:Big Ten Championship: #2 IU 13 vs #1 OSU 10 (Final)
+DESCRIPTION:Indiana Hoosiers at Ohio State Buckeyes\nWhy it's here: Top-10 
+ matchup\; Big Ten Championship\nTV: Fox
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401779840@nfl-calendars
+DTSTAMP:20251220T010000Z
+DTSTART:20251220T010000Z
+DTEND:20251220T043000Z
+SUMMARY:CFP First Round: #9 ALA 34 @ #8 OU 24 (Final)
+DESCRIPTION:Alabama Crimson Tide at Oklahoma Sooners\nWhy it's here: Colleg
+ e Football Playoff First Round Game\; Top-10 matchup\nTV: ABC\, ESPN
+LOCATION:Memorial Stadium (Norman\, OK)\, Norman\, OK
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401779841@nfl-calendars
+DTSTAMP:20251220T170000Z
+DTSTART:20251220T170000Z
+DTEND:20251220T203000Z
+SUMMARY:CFP First Round: #10 MIA 10 @ #7 TA&M 3 (Final)
+DESCRIPTION:Miami Hurricanes at Texas A&M Aggies\nWhy it's here: College Fo
+ otball Playoff First Round Game\; Top-10 matchup\nTV: ABC\, ESPN
+LOCATION:Kyle Field\, College Station\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401779842@nfl-calendars
+DTSTAMP:20251220T203000Z
+DTSTART:20251220T203000Z
+DTEND:20251221T000000Z
+SUMMARY:CFP First Round: #11 TULN 10 @ #6 MISS 41 (Final)
+DESCRIPTION:Tulane Green Wave at Ole Miss Rebels\nWhy it's here: College Fo
+ otball Playoff First Round Game\nTV: TNT\, HBO Max\, truTV\, TBS
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401769070@nfl-calendars
+DTSTAMP:20260101T003000Z
+DTSTART:20260101T003000Z
+DTEND:20260101T040000Z
+SUMMARY:CFP Quarterfinal (Goodyear Cotton Bowl): #10 MIA 24 vs #2 OSU 14 (F
+ inal)
+DESCRIPTION:Miami Hurricanes at Ohio State Buckeyes\nWhy it's here: College
+  Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\; Top-1
+ 0 matchup\nTV: ESPN
+LOCATION:AT&T Stadium\, Arlington\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401769072@nfl-calendars
+DTSTAMP:20260101T210000Z
+DTSTART:20260101T210000Z
+DTEND:20260102T003000Z
+SUMMARY:CFP Quarterfinal (Rose Bowl): #9 ALA 3 vs #1 IU 38 (Final)
+DESCRIPTION:Alabama Crimson Tide at Indiana Hoosiers\nWhy it's here: Colleg
+ e Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential\;
+  Top-10 matchup\nTV: ESPN
+LOCATION:Rose Bowl\, Pasadena\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401769073@nfl-calendars
+DTSTAMP:20260102T010000Z
+DTSTART:20260102T010000Z
+DTEND:20260102T043000Z
+SUMMARY:CFP Quarterfinal (Allstate Sugar Bowl): #6 MISS 39 vs #3 UGA 34 (Fi
+ nal)
+DESCRIPTION:Ole Miss Rebels at Georgia Bulldogs\nWhy it's here: College Foo
+ tball Playoff Quarterfinal at the Allstate Sugar Bowl\; Top-10 matchup\nTV
+ : ESPN
+LOCATION:Caesars Superdome\, New Orleans\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401769075@nfl-calendars
+DTSTAMP:20260109T003000Z
+DTSTART:20260109T003000Z
+DTEND:20260109T040000Z
+SUMMARY:CFP Semifinal (Vrbo Fiesta Bowl): #10 MIA 31 vs #6 MISS 27 (Final)
+DESCRIPTION:Miami Hurricanes at Ole Miss Rebels\nWhy it's here: College Foo
+ tball Playoff Semifinal at the Vrbo Fiesta Bowl\; Top-10 matchup\nTV: ESPN
+LOCATION:State Farm Stadium\, Glendale\, AZ
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401769076@nfl-calendars
+DTSTAMP:20260120T003000Z
+DTSTART:20260120T003000Z
+DTEND:20260120T040000Z
+SUMMARY:CFP National Championship: #10 MIA 21 @ #1 IU 27 (Final)
+DESCRIPTION:Miami Hurricanes at Indiana Hoosiers\nWhy it's here: College Fo
+ otball Playoff National Championship Presented by AT&T\; Top-10 matchup\nT
+ V: ESPN
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401858437@nfl-calendars
+DTSTAMP:20260906T200000Z
+DTSTART:20260906T200000Z
+DTEND:20260906T233000Z
+SUMMARY:WSU 10 @ #17 WASH 24 (Final)
+DESCRIPTION:Washington State Cougars at Washington Huskies\nWhy it's here: 
+ Rivalry: Apple Cup\nTV: NBC
+LOCATION:Husky Stadium\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856682@nfl-calendars
+DTSTAMP:20260912T233000Z
+DTSTART:20260912T233000Z
+DTEND:20260913T030000Z
+SUMMARY:#1 OSU 23 @ #4 TEX 24 (Final)
+DESCRIPTION:Ohio State Buckeyes at Texas Longhorns\nWhy it's here: Top-10 m
+ atchup\nTV: ABC
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856688@nfl-calendars
+DTSTAMP:20260919T233000Z
+DTSTART:20260919T233000Z
+DTEND:20260920T030000Z
+SUMMARY:#7 LSU 24 @ #8 MISS 32 (Final)
+DESCRIPTION:LSU Tigers at Ole Miss Rebels\nWhy it's here: Top-10 matchup\nT
+ V: ABC
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856717@nfl-calendars
+DTSTAMP:20261010T193000Z
+DTSTART:20261010T193000Z
+DTEND:20261010T230000Z
+SUMMARY:#1 TEX 24 vs OU 27 (Final)
+DESCRIPTION:Texas Longhorns at Oklahoma Sooners\nWhy it's here: Rivalry: Re
+ d River Rivalry\nTV: ABC
+LOCATION:Cotton Bowl\, Dallas\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856712@nfl-calendars
+DTSTAMP:20261010T233000Z
+DTSTART:20261010T233000Z
+DTEND:20261011T030000Z
+SUMMARY:#2 UGA 20 @ #6 ALA 17 (Final)
+DESCRIPTION:Georgia Bulldogs at Alabama Crimson Tide\nWhy it's here: Top-10
+  matchup\nTV: ABC
+LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401858488@nfl-calendars
+DTSTAMP:20261017T160000Z
+DTSTART:20261017T160000Z
+DTEND:20261017T193000Z
+SUMMARY:#4 OSU 19 @ #5 IU 15 (Final)
+DESCRIPTION:Ohio State Buckeyes at Indiana Hoosiers\nWhy it's here: Top-10 
+ matchup\nTV: Fox
+LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856723@nfl-calendars
+DTSTAMP:20261017T193000Z
+DTSTART:20261017T193000Z
+DTEND:20261017T230000Z
+SUMMARY:#6 ALA 10 @ #14 TENN 26 (Final)
+DESCRIPTION:Alabama Crimson Tide at Tennessee Volunteers\nWhy it's here: Ri
+ valry: Third Saturday in October\nTV: ABC
+LOCATION:Neyland Stadium\, Knoxville\, TN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856809@nfl-calendars
+DTSTAMP:20261017T233000Z
+DTSTART:20261017T233000Z
+DTEND:20261018T030000Z
+SUMMARY:#2 ND 24 @ #8 BYU 28 (Final)
+DESCRIPTION:Notre Dame Fighting Irish at BYU Cougars\nWhy it's here: Top-10
+  matchup\nTV: ABC
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401858497@nfl-calendars
+DTSTAMP:20261024T193000Z
+DTSTART:20261024T193000Z
+DTEND:20261024T230000Z
+SUMMARY:#15 IOWA 10 @ MINN 13 (Final)
+DESCRIPTION:Iowa Hawkeyes at Minnesota Golden Gophers\nWhy it's here: Rival
+ ry: Floyd of Rosedale\nTV: FS1
+LOCATION:Huntington Bank Stadium\, Minneapolis\, MN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856734@nfl-calendars
+DTSTAMP:20261031T193000Z
+DTSTART:20261031T193000Z
+DTEND:20261031T230000Z
+SUMMARY:#17 FLA 8 vs #3 UGA 27 (Final)
+DESCRIPTION:Florida Gators at Georgia Bulldogs\nWhy it's here: Rivalry: Geo
+ rgia-Florida\nTV: ABC\, Disney+
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856849@nfl-calendars
+DTSTAMP:20261107T170000Z
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:#9 BYU 20 @ #3 UTAH 28 (Final)
+DESCRIPTION:BYU Cougars at Utah Utes\nWhy it's here: Top-10 matchup\; Rival
+ ry: Holy War\nTV: ABC
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856740@nfl-calendars
+DTSTAMP:20261107T203000Z
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:#5 ALA 31 @ #14 LSU 13 (Final)
+DESCRIPTION:Alabama Crimson Tide at LSU Tigers\nWhy it's here: Rivalry: Ala
+ bama-LSU\nTV: ABC\, Disney+
+LOCATION:Tiger Stadium (LA)\, Baton Rouge\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856741@nfl-calendars
+DTSTAMP:20261108T003000Z
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:#2 UGA 42 @ #10 MISS 7 (Final)
+DESCRIPTION:Georgia Bulldogs at Ole Miss Rebels\nWhy it's here: Top-10 matc
+ hup\nTV: ABC
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856762@nfl-calendars
+DTSTAMP:20261127T170000Z
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:MSST 17 @ #22 MISS 41 (Final)
+DESCRIPTION:Mississippi State Bulldogs at Ole Miss Rebels\nWhy it's here: R
+ ivalry: Egg Bowl\nTV: ABC
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856759@nfl-calendars
+DTSTAMP:20261127T203000Z
+DTSTART:20261127T203000Z
+DTEND:20261128T000000Z
+SUMMARY:#20 FLA 26 @ FSU 10 (Final)
+DESCRIPTION:Florida Gators at Florida State Seminoles\nWhy it's here: Rival
+ ry: Sunshine Showdown\nTV: ABC
+LOCATION:Doak Campbell Stadium\, Tallahassee\, FL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856756@nfl-calendars
+DTSTAMP:20261128T003000Z
+DTSTART:20261128T003000Z
+DTEND:20261128T040000Z
+SUMMARY:#3 TEX 16 @ TA&M 6 (Final)
+DESCRIPTION:Texas Longhorns at Texas A&M Aggies\nWhy it's here: Rivalry: Lo
+ ne Star Showdown\nTV: ABC
+LOCATION:Kyle Field\, College Station\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401858540@nfl-calendars
+DTSTAMP:20261128T170000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:MICH 0 @ #21 OSU 45 (Final)
+DESCRIPTION:Michigan Wolverines at Ohio State Buckeyes\nWhy it's here: Riva
+ lry: The Game\nTV: Fox
+LOCATION:Ohio Stadium\, Columbus\, OH
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401858543@nfl-calendars
+DTSTAMP:20261128T203000Z
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:#15 USC 45 @ #9 UCLA 10 (Final)
+DESCRIPTION:USC Trojans at UCLA Bruins\nWhy it's here: Rivalry: UCLA-USC\nT
+ V: CBS
+LOCATION:Rose Bowl\, Pasadena\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401856757@nfl-calendars
+DTSTAMP:20261129T003000Z
+DTSTART:20261129T003000Z
+DTEND:20261129T040000Z
+SUMMARY:AUB 30 @ #6 ALA 23 (Final)
+DESCRIPTION:Auburn Tigers at Alabama Crimson Tide\nWhy it's here: Rivalry: 
+ Iron Bowl\nTV: ABC\, Disney+
+LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401869533@nfl-calendars
+DTSTAMP:20261205T010000Z
+DTSTART:20261205T010000Z
+DTEND:20261205T043000Z
+SUMMARY:Big 12 Championship: #9 TTU 33 vs #2 UTAH 34 (Final)
+DESCRIPTION:Texas Tech Red Raiders at Utah Utes\nWhy it's here: Top-10 matc
+ hup\; Big 12 Championship\nTV: ABC
+LOCATION:AT&T Stadium\, Arlington\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401858318@nfl-calendars
+DTSTAMP:20261205T170000Z
+DTSTART:20261205T170000Z
+DTEND:20261205T203000Z
+SUMMARY:ACC Championship: #7 WAKE 34 vs #6 MIA 31 (Final)
+DESCRIPTION:Wake Forest Demon Deacons at Miami Hurricanes\nWhy it's here: T
+ op-10 matchup\; ACC Championship\nTV: ABC
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401869545@nfl-calendars
+DTSTAMP:20261205T210000Z
+DTSTART:20261205T210000Z
+DTEND:20261206T003000Z
+SUMMARY:SEC Championship: #3 TEX 17 vs #1 UGA 34 (Final)
+DESCRIPTION:Texas Longhorns at Georgia Bulldogs\nWhy it's here: Top-10 matc
+ hup\; SEC Championship\nTV: ABC
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401869534@nfl-calendars
+DTSTAMP:20261206T010000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T043000Z
+SUMMARY:Big Ten Championship: #14 UCLA 21 vs #11 IU 31 (Final)
+DESCRIPTION:UCLA Bruins at Indiana Hoosiers\nWhy it's here: Big Ten Champio
+ nship\nTV: Fox
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401862844@nfl-calendars
+DTSTAMP:20261212T200000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T233000Z
+SUMMARY:NAVY vs ARMY
+DESCRIPTION:Navy Midshipmen at Army Black Knights\nWhy it's here: Rivalry: 
+ Army-Navy\nTV: CBS\nLine: NAVY -3\, O/U 36.5\nRecords: NAVY 5-6\, ARMY 6-5
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874295@nfl-calendars
+DTSTAMP:20261219T010000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T043000Z
+SUMMARY:CFP First Round: #9 IU @ #8 BYU
+DESCRIPTION:Indiana Hoosiers at BYU Cougars\nWhy it's here: College Footbal
+ l Playoff First Round Game\; Top-10 matchup\nTV: ESPN\nLine: BYU -1.5\, O/
+ U 43.5\nRecords: IU 11-2\, BYU 10-2
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874296@nfl-calendars
+DTSTAMP:20261219T170000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T203000Z
+SUMMARY:CFP First Round: #11 IOWA @ #6 TENN
+DESCRIPTION:Iowa Hawkeyes at Tennessee Volunteers\nWhy it's here: College F
+ ootball Playoff First Round Game\nTV: ABC\, ESPN\nLine: TENN -4\, O/U 36.5
+ \nRecords: IOWA 10-2\, TENN 10-2
+LOCATION:Neyland Stadium\, Knoxville\, TN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874297@nfl-calendars
+DTSTAMP:20261219T203000Z
+DTSTART:20261219T203000Z
+DTEND:20261220T000000Z
+SUMMARY:CFP First Round: #12 BOIS @ #5 TEX
+DESCRIPTION:Boise State Broncos at Texas Longhorns\nWhy it's here: College 
+ Football Playoff First Round Game\nTV: TNT\nLine: TEX -20.5\, O/U 51.5\nRe
+ cords: BOIS 11-2\, TEX 10-3
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874298@nfl-calendars
+DTSTAMP:20261220T003000Z
+DTSTART:20261220T003000Z
+DTEND:20261220T040000Z
+SUMMARY:CFP First Round: #10 TTU @ #7 MIA
+DESCRIPTION:Texas Tech Red Raiders at Miami Hurricanes\nWhy it's here: Coll
+ ege Football Playoff First Round Game\; Top-10 matchup\nTV: TNT\nLine: MIA
+  -7\, O/U 64.5\nRecords: TTU 11-2\, MIA 11-2
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874299@nfl-calendars
+DTSTAMP:20261231T003000Z
+DTSTART:20261231T003000Z
+DTEND:20261231T040000Z
+SUMMARY:CFP Quarterfinal (Vrbo Fiesta Bowl): TBD vs #2 UTAH
+DESCRIPTION:TBD at Utah Utes\nWhy it's here: College Football Playoff Quart
+ erfinal at the Vrbo Fiesta Bowl\nTV: TNT\nRecords: UTAH 13-0
+LOCATION:State Farm Stadium\, Glendale\, AZ
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874320@nfl-calendars
+DTSTAMP:20270101T170000Z
+DTSTART:20270101T170000Z
+DTEND:20270101T203000Z
+SUMMARY:CFP Quarterfinal (Goodyear Cotton Bowl): TBD vs #3 ND
+DESCRIPTION:TBD at Notre Dame Fighting Irish\nWhy it's here: College Footba
+ ll Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\nTV: TNT\nReco
+ rds: ND 11-1
+LOCATION:AT&T Stadium\, Arlington\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874342@nfl-calendars
+DTSTAMP:20270101T210000Z
+DTSTART:20270101T210000Z
+DTEND:20270102T003000Z
+SUMMARY:CFP Quarterfinal (Chick-fil-A Peach Bowl): TBD vs #1 UGA
+DESCRIPTION:TBD at Georgia Bulldogs\nWhy it's here: College Football Playof
+ f Quarterfinal at the Chick-fil-A Peach Bowl\nTV: ABC\, ESPN\nRecords: UGA
+  12-1
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874321@nfl-calendars
+DTSTAMP:20270102T010000Z
+DTSTART:20270102T010000Z
+DTEND:20270102T043000Z
+SUMMARY:CFP Quarterfinal (Rose Bowl): TBD vs #4 WAKE
+DESCRIPTION:TBD at Wake Forest Demon Deacons\nWhy it's here: College Footba
+ ll Playoff Quarterfinal at the Rose Bowl Presented by Prudential\nTV: ESPN
+ \nRecords: WAKE 12-1
+LOCATION:Rose Bowl\, Pasadena\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874300@nfl-calendars
+DTSTAMP:20270115T003000Z
+DTSTART:20270115T003000Z
+DTEND:20270115T040000Z
+SUMMARY:CFP Semifinal (Capital One Orange Bowl): TBD vs TBD
+DESCRIPTION:TBD at TBD\nWhy it's here: College Football Playoff Semifinal a
+ t the Capital One Orange Bowl\nTV: TNT
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874301@nfl-calendars
+DTSTAMP:20270116T003000Z
+DTSTART:20270116T003000Z
+DTEND:20270116T040000Z
+SUMMARY:CFP Semifinal (Allstate Sugar Bowl): TBD vs TBD
+DESCRIPTION:TBD at TBD\nWhy it's here: College Football Playoff Semifinal a
+ t the Allstate Sugar Bowl\nTV: ABC\, ESPN
+LOCATION:Caesars Superdome\, New Orleans\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-cfb-401874322@nfl-calendars
+DTSTAMP:20270126T003000Z
+DTSTART:20270126T003000Z
+DTEND:20270126T040000Z
+SUMMARY:CFP National Championship: TBD vs TBD
+DESCRIPTION:TBD at TBD\nWhy it's here: College Football Playoff National Ch
+ ampionship Presented by AT&T\nTV: ABC\, ESPN
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+END:VEVENT
+END:VCALENDAR
