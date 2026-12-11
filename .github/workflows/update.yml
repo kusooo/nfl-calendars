@@ -28,6 +28,9 @@ jobs:
         run: python build_calendars.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build big college football games and boxing calendars
+        continue-on-error: true   # a problem here shouldn't hold back the NFL calendars
+        run: python build_extras.py
       - name: Keep schedule alive (GitHub pauses cron after 60 days without commits)
         run: |
           month=$(date -u +%Y-%m)
@@ -37,4 +40,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add calendars .keepalive recaps.json
+          if [ -f boxing.json ]; then git add boxing.json; fi
           git diff --cached --quiet || (git commit -m "Update calendars $(date -u +%F)" && git push)
