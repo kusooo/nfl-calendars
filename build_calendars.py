@@ -234,7 +234,7 @@ def _stamp(dt):
     return dt.strftime("%Y%m%dT%H%M%SZ")
 
 
-def vevent(uid, start, summary, description, location=None, all_day_date=None):
+def vevent(uid, start, summary, description, location=None, all_day_date=None, length=GAME_LENGTH):
     # Fixed DTSTAMP keeps files byte-identical between runs unless the game data changes.
     lines = ["BEGIN:VEVENT", f"UID:{uid}@nfl-calendars", "DTSTAMP:" + _stamp(start)]
     if all_day_date:
@@ -242,7 +242,7 @@ def vevent(uid, start, summary, description, location=None, all_day_date=None):
         lines.append("DTEND;VALUE=DATE:" + (all_day_date + timedelta(days=1)).strftime("%Y%m%d"))
     else:
         lines.append("DTSTART:" + _stamp(start))
-        lines.append("DTEND:" + _stamp(start + GAME_LENGTH))
+        lines.append("DTEND:" + _stamp(start + length))
     lines.append("SUMMARY:" + _escape(summary))
     lines.append("DESCRIPTION:" + _escape(description))
     if location:
