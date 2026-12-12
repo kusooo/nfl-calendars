@@ -8,10 +8,11 @@ Auto-updating `.ics` calendars built from ESPN's public schedule API:
 | Houston Texans (regular season + playoffs) | `calendars/texans.ics` |
 | NFL Playoffs + Super Bowl | `calendars/playoffs.ics` |
 | NFL Prime Time (Thu/Sun/Mon night + Christmas; no international games) | `calendars/primetime.ics` |
+| NFL Big Games (the playoffs and prime-time calendars combined) | `calendars/nfl-big-games.ics` |
 | Big College Football Games (CFP, top-10 vs top-10, Power 4 title games, big rivalries; no Oregon or Houston games) | `calendars/cfb-big-games.ics` |
 | Big Boxing Fights (big names and undisputed fights) | `calendars/boxing.ics` |
 
-The playoffs and prime-time calendars leave out Eagles and Texans games, since those are already on the team calendars (so nothing shows twice).
+The playoffs, prime-time and NFL Big Games calendars leave out Eagles and Texans games, since those are already on the team calendars (so nothing shows twice).
 
 A GitHub Action rebuilds them daily: final scores go into event titles, flexed kickoff times update, playoff matchups fill in as they're set, and the season rolls over every March automatically. Each calendar keeps the previous season too, so nothing disappears between the rollover and the May schedule release. Games without a set kickoff show as all-day "time TBD" events.
 
@@ -47,6 +48,7 @@ https://raw.githubusercontent.com/kusooo/nfl-calendars/main/calendars/eagles.ics
 https://raw.githubusercontent.com/kusooo/nfl-calendars/main/calendars/texans.ics
 https://raw.githubusercontent.com/kusooo/nfl-calendars/main/calendars/playoffs.ics
 https://raw.githubusercontent.com/kusooo/nfl-calendars/main/calendars/primetime.ics
+https://raw.githubusercontent.com/kusooo/nfl-calendars/main/calendars/nfl-big-games.ics
 https://raw.githubusercontent.com/kusooo/nfl-calendars/main/calendars/cfb-big-games.ics
 https://raw.githubusercontent.com/kusooo/nfl-calendars/main/calendars/boxing.ics
 ```
