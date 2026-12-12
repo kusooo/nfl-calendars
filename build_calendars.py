@@ -436,6 +436,9 @@ def main(argv=None):
     prime = dedupe(e for s in seasons for e in s.regular if is_prime_time(e) and not ours(e))
     write("NFL Prime Time", "primetime.ics", [entry(e) for e in prime])
 
+    # Both of the above in one calendar; dedupe keeps a game that's in both once.
+    write("NFL Big Games", "nfl-big-games.ics", [entry(e) for e in dedupe(playoffs + prime)])
+
     now = datetime.now(timezone.utc)
     recaps = []
     for slug, (tid, short) in TEAMS.items():
