@@ -23,7 +23,7 @@
    "strDescriptionEN": "Tyson Fury and Anthony Joshua finally meet at Cardiff's Principality Stadium in one of the most anticipated fights in British boxing history. The two former heavyweight world champions headline a blockbuster card that also features Deontay Wilder against Martin Bakole. After years of unsuccessful negotiations, the long-awaited showdown will settle one of boxing's biggest domestic rivalries.",
    "strEvent": "Tyson Fury vs Anthony Joshua",
    "strPostponed": "no",
-   "strStatus": "NS",
+   "strStatus": "FT",
    "strTime": "20:00:00",
    "strTimestamp": "2026-12-11T20:00:00",
    "strVenue": "Principality Stadium"
@@ -51,7 +51,7 @@
    "strDescriptionEN": "Dmitry Bivol defends his unified WBA, IBF and WBO light heavyweight world titles against former super middleweight champion Callum Smith in Yekaterinburg. The Russian champion faces a dangerous challenger looking to become a two-division world champion.",
    "strEvent": "Dmitry Bivol vs Callum Smith",
    "strPostponed": "no",
-   "strStatus": "",
+   "strStatus": "FT",
    "strTime": "12:00:00",
    "strTimestamp": "2026-12-12T12:00:00",
    "strVenue": "UMMC Arena"
@@ -183,5 +183,5 @@
    "strVenue": "State Farm Arena"
   }
  },
- "fetched_at": "2026-12-12T03:55:38+00:00"
+ "fetched_at": "2026-12-13T02:32:06+00:00"
 }

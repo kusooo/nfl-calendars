@@ -558,9 +558,9 @@ UID:espn-cfb-401862844@nfl-calendars
 DTSTAMP:20261212T200000Z
 DTSTART:20261212T200000Z
 DTEND:20261212T233000Z
-SUMMARY:NAVY vs ARMY
+SUMMARY:NAVY 24 vs ARMY 27 (Final)
 DESCRIPTION:Navy Midshipmen at Army Black Knights\nWhy it's here: Rivalry: 
- Army-Navy\nTV: CBS\nRecords: NAVY 5-6\, ARMY 6-5
+ Army-Navy\nTV: CBS
 LOCATION:MetLife Stadium\, East Rutherford\, NJ
 END:VEVENT
 BEGIN:VEVENT
@@ -571,7 +571,7 @@ DTEND:20261219T043000Z
 SUMMARY:CFP First Round: #9 IU @ #8 BYU
 DESCRIPTION:Indiana Hoosiers at BYU Cougars\nWhy it's here: College Footbal
  l Playoff First Round Game\; Top-10 matchup\nTV: ESPN\nLine: BYU -1.5\, O/
- U 43.5\nRecords: IU 11-2\, BYU 10-2
+ U 44.5\nRecords: IU 11-2\, BYU 10-2
 LOCATION:LaVell Edwards Stadium\, Provo\, UT
 END:VEVENT
 BEGIN:VEVENT
