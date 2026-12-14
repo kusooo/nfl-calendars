@@ -958,7 +958,7 @@ DTSTART:20261218T011500Z
 DTEND:20261218T044500Z
 SUMMARY:SF @ LAC
 DESCRIPTION:San Francisco 49ers at Los Angeles Chargers\nWeek 15\nTV: Prime
-  Video\nLine: SF -12.5\, O/U 47.5\nRecords: SF 12-1\, LAC 2-11
+  Video\nLine: SF -11.5\, O/U 49.5\nRecords: SF 12-1\, LAC 2-11
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -968,7 +968,7 @@ DTSTART:20261220T012000Z
 DTEND:20261220T045000Z
 SUMMARY:CHI @ BUF
 DESCRIPTION:Chicago Bears at Buffalo Bills\nWeek 15\nTV: CBS\nLine: BUF -2.
- 5\, O/U 53.5\nRecords: CHI 11-2\, BUF 11-2
+ 5\, O/U 55.5\nRecords: CHI 11-2\, BUF 11-2
 LOCATION:Highmark Stadium\, Orchard Park\, NY
 END:VEVENT
 BEGIN:VEVENT
@@ -978,7 +978,7 @@ DTSTART:20261221T012000Z
 DTEND:20261221T045000Z
 SUMMARY:DET @ MIN
 DESCRIPTION:Detroit Lions at Minnesota Vikings\nWeek 15\nDivision game (NFC
-  North)\nTV: NBC\nLine: MIN -3.5\, O/U 46.5\nRecords: DET 10-3\, MIN 10-3
+  North)\nTV: NBC\nLine: MIN -3.5\, O/U 45.5\nRecords: DET 10-3\, MIN 10-3
 LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
