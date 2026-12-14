@@ -382,8 +382,7 @@ DTSTART:20261220T180000Z
 DTEND:20261220T213000Z
 SUMMARY:JAX @ HOU
 DESCRIPTION:Jacksonville Jaguars at Houston Texans\nWeek 15\nDivision game 
- (AFC South)\nTV: CBS\nLine: JAX -1.5\, O/U 47.5\nRecords: JAX 8-4\, HOU 5-
- 8
+ (AFC South)\nTV: CBS\nLine: JAX -3\, O/U 47.5\nRecords: JAX 8-4\, HOU 5-8
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -403,7 +402,7 @@ DTSTART:20270105T011500Z
 DTEND:20270105T044500Z
 SUMMARY:HOU @ GB
 DESCRIPTION:Houston Texans at Green Bay Packers\nWeek 17\nTV: ESPN\nRecords
- : HOU 5-8\, GB 7-5
+ : HOU 5-8\, GB 7-6
 LOCATION:Lambeau Field\, Green Bay\, WI
 END:VEVENT
 BEGIN:VEVENT
