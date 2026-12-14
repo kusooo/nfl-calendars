@@ -37,7 +37,7 @@
    "strDescriptionEN": "Matchroom Boxing returns to the prestigious Salle des Étoiles in Monaco, where unbeaten British prospect George Liddard challenges experienced French boxer Michel Soro for the IBO World Middleweight Championship. The undercard features Josh Padley against Moussa Gholam and an all-British clash between Ishmael Davis and Junaid Bostan.",
    "strEvent": "Monte Carlo Showdown VII",
    "strPostponed": "no",
-   "strStatus": "",
+   "strStatus": "FT",
    "strTime": "17:00:00",
    "strTimestamp": "2026-12-12T17:00:00",
    "strVenue": ""
@@ -79,9 +79,9 @@
    "strDescriptionEN": "Former super welterweight world champion Tim Tszyu faces experienced Cuban southpaw Erislandy Lara in an intriguing clash of styles. Tszyu's aggressive, pressure-based approach will be tested against Lara's technical boxing and extensive world championship experience.",
    "strEvent": "Tim Tszyu vs Erislandy Lara",
    "strPostponed": "no",
-   "strStatus": "",
-   "strTime": "00:00:00",
-   "strTimestamp": "2026-12-13T00:00:00",
+   "strStatus": "FT",
+   "strTime": "03:00:00",
+   "strTimestamp": "2026-12-13T03:00:00",
    "strVenue": "Cbus Super Stadium"
   },
   "2646698": {
@@ -183,5 +183,5 @@
    "strVenue": "State Farm Arena"
   }
  },
- "fetched_at": "2026-12-13T02:32:06+00:00"
+ "fetched_at": "2026-12-14T02:19:06+00:00"
 }

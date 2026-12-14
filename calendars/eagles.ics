@@ -360,9 +360,10 @@ UID:espn-401873114@nfl-calendars
 DTSTAMP:20261213T180000Z
 DTSTART:20261213T180000Z
 DTEND:20261213T213000Z
-SUMMARY:IND @ PHI
-DESCRIPTION:Indianapolis Colts at Philadelphia Eagles\nWeek 14\nTV: Fox\nLi
- ne: PHI -3\, O/U 42.5\nRecords: IND 3-9\, PHI 4-8
+SUMMARY:IND 27 @ PHI 0 (Final)
+DESCRIPTION:Final: Eagles 0\, Colts 27 (L)\nEagles record: 4-9\nNext: vs Se
+ attle Seahawks\, Sat Dec 19\, 5:00 PM ET (Fox)\n\nIndianapolis Colts at Ph
+ iladelphia Eagles\nWeek 14\nTV: Fox
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +373,7 @@ DTSTART:20261219T220000Z
 DTEND:20261220T013000Z
 SUMMARY:SEA @ PHI
 DESCRIPTION:Seattle Seahawks at Philadelphia Eagles\nWeek 15\nTV: Fox\nLine
- : SEA -7\, O/U 40.5\nRecords: SEA 7-5\, PHI 4-8
+ : SEA -9.5\, O/U 39.5\nRecords: SEA 8-5\, PHI 4-9
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -382,7 +383,7 @@ DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
 SUMMARY:HOU @ PHI
 DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nRecords: HOU 5-7\, PHI 4-8
+ \nRecords: HOU 5-8\, PHI 4-9
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -392,7 +393,7 @@ DTSTART:20270104T012000Z
 DTEND:20270104T045000Z
 SUMMARY:PHI @ SF
 DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nWeek 17\nTV: NBC\nR
- ecords: PHI 4-8\, SF 11-1
+ ecords: PHI 4-9\, SF 12-1
 LOCATION:Levi's Stadium\, Santa Clara\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -402,7 +403,7 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:PHI @ NYG (time TBD)
 DESCRIPTION:Philadelphia Eagles at New York Giants\nWeek 18\nFlex Game: 1/9
-  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-8\, NYG 7-4-1\nKickoff 
+  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-9\, NYG 7-5-1\nKickoff 
  time TBD
 LOCATION:MetLife Stadium\, East Rutherford\, NJ
 END:VEVENT
