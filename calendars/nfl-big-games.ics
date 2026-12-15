@@ -946,9 +946,8 @@ UID:espn-401873123@nfl-calendars
 DTSTAMP:20261215T011500Z
 DTSTART:20261215T011500Z
 DTEND:20261215T044500Z
-SUMMARY:PIT @ JAX
-DESCRIPTION:Pittsburgh Steelers at Jacksonville Jaguars\nWeek 14\nTV: ESPN\
- nLine: JAX -6\, O/U 37.5\nRecords: PIT 8-4\, JAX 8-4
+SUMMARY:PIT 9 @ JAX 27 (Final)
+DESCRIPTION:Pittsburgh Steelers at Jacksonville Jaguars\nWeek 14\nTV: ESPN
 LOCATION:EverBank Stadium\, Jacksonville\, FL
 END:VEVENT
 BEGIN:VEVENT
@@ -968,7 +967,7 @@ DTSTART:20261220T012000Z
 DTEND:20261220T045000Z
 SUMMARY:CHI @ BUF
 DESCRIPTION:Chicago Bears at Buffalo Bills\nWeek 15\nTV: CBS\nLine: BUF -2.
- 5\, O/U 55.5\nRecords: CHI 11-2\, BUF 11-2
+ 5\, O/U 56.5\nRecords: CHI 11-2\, BUF 11-2
 LOCATION:Highmark Stadium\, Orchard Park\, NY
 END:VEVENT
 BEGIN:VEVENT
@@ -1022,13 +1021,23 @@ DESCRIPTION:Los Angeles Rams at Seattle Seahawks\nWeek 16\nDivision game (N
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401873147@nfl-calendars
+DTSTAMP:20261227T010000Z
+DTSTART:20261227T010000Z
+DTEND:20261227T043000Z
+SUMMARY:WSH @ MIN
+DESCRIPTION:Washington Commanders at Minnesota Vikings\nWeek 16\nTV: NFL Ne
+ t\nRecords: WSH 6-6-1\, MIN 10-3
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401873154@nfl-calendars
 DTSTAMP:20261228T012000Z
 DTSTART:20261228T012000Z
 DTEND:20261228T045000Z
 SUMMARY:JAX @ DAL
 DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nRecor
- ds: JAX 8-4\, DAL 5-8
+ ds: JAX 9-4\, DAL 5-8
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
