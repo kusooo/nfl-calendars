@@ -383,7 +383,7 @@ DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
 SUMMARY:HOU @ PHI
 DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nRecords: HOU 5-8\, PHI 4-9
+ \nLine: HOU -6.5\, O/U 41.5\nRecords: HOU 5-8\, PHI 4-9
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT

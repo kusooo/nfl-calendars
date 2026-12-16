@@ -957,7 +957,7 @@ DTSTART:20261218T011500Z
 DTEND:20261218T044500Z
 SUMMARY:SF @ LAC
 DESCRIPTION:San Francisco 49ers at Los Angeles Chargers\nWeek 15\nTV: Prime
-  Video\nLine: SF -11.5\, O/U 49.5\nRecords: SF 12-1\, LAC 2-11
+  Video\nLine: SF -10.5\, O/U 50.5\nRecords: SF 12-1\, LAC 2-11
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -977,7 +977,7 @@ DTSTART:20261221T012000Z
 DTEND:20261221T045000Z
 SUMMARY:DET @ MIN
 DESCRIPTION:Detroit Lions at Minnesota Vikings\nWeek 15\nDivision game (NFC
-  North)\nTV: NBC\nLine: MIN -3.5\, O/U 45.5\nRecords: DET 10-3\, MIN 10-3
+  North)\nTV: NBC\nLine: MIN -4.5\, O/U 45.5\nRecords: DET 10-3\, MIN 10-3
 LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
@@ -997,7 +997,8 @@ DTSTART:20261225T180000Z
 DTEND:20261225T213000Z
 SUMMARY:GB @ CHI
 DESCRIPTION:Green Bay Packers at Chicago Bears\nWeek 16\nDivision game (NFC
-  North)\nTV: Netflix\nRecords: GB 7-6\, CHI 11-2
+  North)\nTV: Netflix\nLine: CHI -4.5\, O/U 49.5\nRecords: GB 7-6\, CHI 11-
+ 2
 LOCATION:Soldier Field\, Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
@@ -1006,8 +1007,8 @@ DTSTAMP:20261225T213000Z
 DTSTART:20261225T213000Z
 DTEND:20261226T010000Z
 SUMMARY:BUF @ DEN
-DESCRIPTION:Buffalo Bills at Denver Broncos\nWeek 16\nTV: Netflix\nRecords:
-  BUF 11-2\, DEN 10-3
+DESCRIPTION:Buffalo Bills at Denver Broncos\nWeek 16\nTV: Netflix\nLine: BU
+ F -2.5\, O/U 48.5\nRecords: BUF 11-2\, DEN 10-3
 LOCATION:Empower Field at Mile High\, Denver\, CO
 END:VEVENT
 BEGIN:VEVENT
@@ -1017,7 +1018,7 @@ DTSTART:20261226T011500Z
 DTEND:20261226T044500Z
 SUMMARY:LAR @ SEA
 DESCRIPTION:Los Angeles Rams at Seattle Seahawks\nWeek 16\nDivision game (N
- FC West)\nTV: Fox\nRecords: LAR 7-6\, SEA 8-5
+ FC West)\nTV: Fox\nLine: SEA -4.5\, O/U 40.5\nRecords: LAR 7-6\, SEA 8-5
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
@@ -1027,7 +1028,7 @@ DTSTART:20261227T010000Z
 DTEND:20261227T043000Z
 SUMMARY:WSH @ MIN
 DESCRIPTION:Washington Commanders at Minnesota Vikings\nWeek 16\nTV: NFL Ne
- t\nRecords: WSH 6-6-1\, MIN 10-3
+ t\nLine: MIN -6.5\, O/U 43.5\nRecords: WSH 6-6-1\, MIN 10-3
 LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
@@ -1036,8 +1037,8 @@ DTSTAMP:20261228T012000Z
 DTSTART:20261228T012000Z
 DTEND:20261228T045000Z
 SUMMARY:JAX @ DAL
-DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nRecor
- ds: JAX 9-4\, DAL 5-8
+DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nLine:
+  JAX -3.5\, O/U 54.5\nRecords: JAX 9-4\, DAL 5-8
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -1046,8 +1047,8 @@ DTSTAMP:20261229T011500Z
 DTSTART:20261229T011500Z
 DTEND:20261229T044500Z
 SUMMARY:NYG @ DET
-DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC\nReco
- rds: NYG 7-5-1\, DET 10-3
+DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC\nLine
+ : DET -6.5\, O/U 49.5\nRecords: NYG 7-5-1\, DET 10-3
 LOCATION:Ford Field\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
