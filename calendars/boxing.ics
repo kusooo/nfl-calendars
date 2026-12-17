@@ -84,4 +84,14 @@ DESCRIPTION:Start time is for the card\; the main event usually starts 2-3
  hours later.
 LOCATION:State Farm Arena\, Atlanta\, Georgia\, United States
 END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2649990@nfl-calendars
+DTSTAMP:20270309T000000Z
+DTSTART:20270309T000000Z
+DTEND:20270309T040000Z
+SUMMARY:Naoya Inoue vs Bruce Carrington
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.
+LOCATION:Tokyo Dome\, Tokyo\, Japan
+END:VEVENT
 END:VCALENDAR

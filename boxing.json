@@ -181,7 +181,21 @@
    "strTime": "00:00:00",
    "strTimestamp": "2027-02-27T00:00:00",
    "strVenue": "State Farm Arena"
+  },
+  "2649990": {
+   "dateEvent": "2027-03-09",
+   "dateEventLocal": "2027-03-09",
+   "idEvent": "2649990",
+   "strCity": "Tokyo",
+   "strCountry": "Japan",
+   "strDescriptionEN": null,
+   "strEvent": "Naoya Inoue vs Bruce Carrington",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-03-09T00:00:00",
+   "strVenue": "Tokyo Dome"
   }
  },
- "fetched_at": "2026-12-16T04:55:19+00:00"
+ "fetched_at": "2026-12-17T17:01:58+00:00"
 }
