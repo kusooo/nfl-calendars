@@ -571,7 +571,7 @@ DTEND:20261219T043000Z
 SUMMARY:CFP First Round: #9 IU @ #8 BYU
 DESCRIPTION:Indiana Hoosiers at BYU Cougars\nWhy it's here: College Footbal
  l Playoff First Round Game\; Top-10 matchup\nTV: ESPN\nLine: IU -1.5\, O/U
-  43.5\nRecords: IU 11-2\, BYU 10-2
+  44.5\nRecords: IU 11-2\, BYU 10-2
 LOCATION:LaVell Edwards Stadium\, Provo\, UT
 END:VEVENT
 BEGIN:VEVENT
@@ -581,8 +581,8 @@ DTSTART:20261219T170000Z
 DTEND:20261219T203000Z
 SUMMARY:CFP First Round: #11 IOWA @ #6 TENN
 DESCRIPTION:Iowa Hawkeyes at Tennessee Volunteers\nWhy it's here: College F
- ootball Playoff First Round Game\nTV: ABC\, ESPN\nLine: TENN -4.5\, O/U 36
- .5\nRecords: IOWA 10-2\, TENN 10-2
+ ootball Playoff First Round Game\nTV: ABC\, ESPN\nLine: TENN -4\, O/U 36.5
+ \nRecords: IOWA 10-2\, TENN 10-2
 LOCATION:Neyland Stadium\, Knoxville\, TN
 END:VEVENT
 BEGIN:VEVENT
@@ -592,7 +592,7 @@ DTSTART:20261219T203000Z
 DTEND:20261220T000000Z
 SUMMARY:CFP First Round: #12 BOIS @ #5 TEX
 DESCRIPTION:Boise State Broncos at Texas Longhorns\nWhy it's here: College 
- Football Playoff First Round Game\nTV: TNT\nLine: TEX -18.5\, O/U 51.5\nRe
+ Football Playoff First Round Game\nTV: TNT\nLine: TEX -17.5\, O/U 51.5\nRe
  cords: BOIS 11-2\, TEX 10-3
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 END:VEVENT
@@ -604,7 +604,7 @@ DTEND:20261220T040000Z
 SUMMARY:CFP First Round: #10 TTU @ #7 MIA
 DESCRIPTION:Texas Tech Red Raiders at Miami Hurricanes\nWhy it's here: Coll
  ege Football Playoff First Round Game\; Top-10 matchup\nTV: TNT\nLine: MIA
-  -8.5\, O/U 62.5\nRecords: TTU 11-2\, MIA 11-2
+  -7\, O/U 64.5\nRecords: TTU 11-2\, MIA 11-2
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
 END:VEVENT
 BEGIN:VEVENT
