@@ -568,10 +568,9 @@ UID:espn-cfb-401874295@nfl-calendars
 DTSTAMP:20261219T010000Z
 DTSTART:20261219T010000Z
 DTEND:20261219T043000Z
-SUMMARY:CFP First Round: #9 IU @ #8 BYU
+SUMMARY:CFP First Round: #9 IU 21 @ #8 BYU 31 (Final)
 DESCRIPTION:Indiana Hoosiers at BYU Cougars\nWhy it's here: College Footbal
- l Playoff First Round Game\; Top-10 matchup\nTV: ESPN\nLine: IU -1.5\, O/U
-  44.5\nRecords: IU 11-2\, BYU 10-2
+ l Playoff First Round Game\; Top-10 matchup\nTV: ESPN
 LOCATION:LaVell Edwards Stadium\, Provo\, UT
 END:VEVENT
 BEGIN:VEVENT
@@ -581,8 +580,8 @@ DTSTART:20261219T170000Z
 DTEND:20261219T203000Z
 SUMMARY:CFP First Round: #11 IOWA @ #6 TENN
 DESCRIPTION:Iowa Hawkeyes at Tennessee Volunteers\nWhy it's here: College F
- ootball Playoff First Round Game\nTV: ABC\, ESPN\nLine: TENN -4\, O/U 36.5
- \nRecords: IOWA 10-2\, TENN 10-2
+ ootball Playoff First Round Game\nTV: ABC\, ESPN\nLine: TENN -3.5\, O/U 36
+ .5\nRecords: IOWA 10-2\, TENN 10-2
 LOCATION:Neyland Stadium\, Knoxville\, TN
 END:VEVENT
 BEGIN:VEVENT
@@ -604,7 +603,7 @@ DTEND:20261220T040000Z
 SUMMARY:CFP First Round: #10 TTU @ #7 MIA
 DESCRIPTION:Texas Tech Red Raiders at Miami Hurricanes\nWhy it's here: Coll
  ege Football Playoff First Round Game\; Top-10 matchup\nTV: TNT\nLine: MIA
-  -7\, O/U 64.5\nRecords: TTU 11-2\, MIA 11-2
+  -7.5\, O/U 63.5\nRecords: TTU 11-2\, MIA 11-2
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
 END:VEVENT
 BEGIN:VEVENT
@@ -633,10 +632,10 @@ UID:espn-cfb-401874342@nfl-calendars
 DTSTAMP:20270101T210000Z
 DTSTART:20270101T210000Z
 DTEND:20270102T003000Z
-SUMMARY:CFP Quarterfinal (Chick-fil-A Peach Bowl): TBD vs #1 UGA
-DESCRIPTION:TBD at Georgia Bulldogs\nWhy it's here: College Football Playof
- f Quarterfinal at the Chick-fil-A Peach Bowl\nTV: ABC\, ESPN\nRecords: UGA
-  12-1
+SUMMARY:CFP Quarterfinal (Chick-fil-A Peach Bowl): #8 BYU vs #1 UGA
+DESCRIPTION:BYU Cougars at Georgia Bulldogs\nWhy it's here: College Footbal
+ l Playoff Quarterfinal at the Chick-fil-A Peach Bowl\; Top-10 matchup\nTV:
+  ABC\, ESPN\nLine: UGA -17.5\, O/U 48.5\nRecords: BYU 11-2\, UGA 12-1
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
 END:VEVENT
 BEGIN:VEVENT
