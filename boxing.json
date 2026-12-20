@@ -9,7 +9,7 @@
    "strDescriptionEN": "Anthony Cacace makes the first defence of his WBA super featherweight world title against former WBA featherweight champion Nick Ball in Belfast. Cacace will look to capitalise on home advantage, while Ball aims to become a two-division world champion in an eagerly anticipated domestic showdown.",
    "strEvent": "Anthony Cacace vs Nick Ball",
    "strPostponed": "no",
-   "strStatus": "",
+   "strStatus": "FT",
    "strTime": "17:00:00",
    "strTimestamp": "2026-12-19T17:00:00",
    "strVenue": "SSE Arena Belfast"
@@ -121,7 +121,7 @@
    "strDescriptionEN": "Undefeated three-division world champion Devin Haney returns to San Francisco to face Australia's Liam Paro in a WBO and IBF welterweight world title unification bout. The co-main event features former WBO welterweight champion Brian Norman Jr. against experienced contender Abel Ramos.",
    "strEvent": "Devin Haney vs Liam Paro",
    "strPostponed": "no",
-   "strStatus": "",
+   "strStatus": "FT",
    "strTime": "22:00:00",
    "strTimestamp": "2026-12-19T22:00:00",
    "strVenue": "Chase Center"
@@ -132,13 +132,13 @@
    "idEvent": "2646739",
    "strCity": "Accra",
    "strCountry": "Ghana",
-   "strDescriptionEN": null,
+   "strDescriptionEN": "WBA number-one ranked heavyweight contender Jarrell Miller faces 2016 Olympic gold medallist Tony Yoka in the headline bout of The Showdown II in Accra, Ghana. Miller looks to strengthen his world title credentials following his victory over Lenier Pero, while Yoka aims to revive his championship ambitions with a statement win. The undercard features former world champion Charlie Edwards against unbeaten Ghanaian prospect Theo Allotey.",
    "strEvent": "Jarrell Miller vs Tony Yoka",
    "strPostponed": "no",
-   "strStatus": null,
-   "strTime": "00:00:00",
-   "strTimestamp": "2026-12-20T00:00:00",
-   "strVenue": "The Grand Arena"
+   "strStatus": "NS",
+   "strTime": "15:00:00",
+   "strTimestamp": "2026-12-20T15:00:00",
+   "strVenue": ""
   },
   "2647012": {
    "dateEvent": "2027-01-11",
@@ -197,5 +197,5 @@
    "strVenue": "Tokyo Dome"
   }
  },
- "fetched_at": "2026-12-19T15:40:03+00:00"
+ "fetched_at": "2026-12-20T15:55:53+00:00"
 }

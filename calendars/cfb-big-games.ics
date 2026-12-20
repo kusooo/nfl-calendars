@@ -578,10 +578,9 @@ UID:espn-cfb-401874296@nfl-calendars
 DTSTAMP:20261219T170000Z
 DTSTART:20261219T170000Z
 DTEND:20261219T203000Z
-SUMMARY:CFP First Round: #11 IOWA @ #6 TENN
+SUMMARY:CFP First Round: #11 IOWA 25 @ #6 TENN 24 (Final)
 DESCRIPTION:Iowa Hawkeyes at Tennessee Volunteers\nWhy it's here: College F
- ootball Playoff First Round Game\nTV: ABC\, ESPN\nLine: TENN -3.5\, O/U 36
- .5\nRecords: IOWA 10-2\, TENN 10-2
+ ootball Playoff First Round Game\nTV: ABC\, ESPN
 LOCATION:Neyland Stadium\, Knoxville\, TN
 END:VEVENT
 BEGIN:VEVENT
@@ -589,10 +588,9 @@ UID:espn-cfb-401874297@nfl-calendars
 DTSTAMP:20261219T203000Z
 DTSTART:20261219T203000Z
 DTEND:20261220T000000Z
-SUMMARY:CFP First Round: #12 BOIS @ #5 TEX
+SUMMARY:CFP First Round: #12 BOIS 18 @ #5 TEX 44 (Final)
 DESCRIPTION:Boise State Broncos at Texas Longhorns\nWhy it's here: College 
- Football Playoff First Round Game\nTV: TNT\nLine: TEX -17.5\, O/U 51.5\nRe
- cords: BOIS 11-2\, TEX 10-3
+ Football Playoff First Round Game\nTV: TNT
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -600,10 +598,9 @@ UID:espn-cfb-401874298@nfl-calendars
 DTSTAMP:20261220T003000Z
 DTSTART:20261220T003000Z
 DTEND:20261220T040000Z
-SUMMARY:CFP First Round: #10 TTU @ #7 MIA
+SUMMARY:CFP First Round: #10 TTU 33 @ #7 MIA 35 (Final)
 DESCRIPTION:Texas Tech Red Raiders at Miami Hurricanes\nWhy it's here: Coll
- ege Football Playoff First Round Game\; Top-10 matchup\nTV: TNT\nLine: MIA
-  -7.5\, O/U 63.5\nRecords: TTU 11-2\, MIA 11-2
+ ege Football Playoff First Round Game\; Top-10 matchup\nTV: TNT
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
 END:VEVENT
 BEGIN:VEVENT
@@ -611,9 +608,10 @@ UID:espn-cfb-401874299@nfl-calendars
 DTSTAMP:20261231T003000Z
 DTSTART:20261231T003000Z
 DTEND:20261231T040000Z
-SUMMARY:CFP Quarterfinal (Vrbo Fiesta Bowl): TBD vs #2 UTAH
-DESCRIPTION:TBD at Utah Utes\nWhy it's here: College Football Playoff Quart
- erfinal at the Vrbo Fiesta Bowl\nTV: TNT\nRecords: UTAH 13-0
+SUMMARY:CFP Quarterfinal (Vrbo Fiesta Bowl): #7 MIA vs #2 UTAH
+DESCRIPTION:Miami Hurricanes at Utah Utes\nWhy it's here: College Football 
+ Playoff Quarterfinal at the Vrbo Fiesta Bowl\; Top-10 matchup\nTV: TNT\nLi
+ ne: MIA -1.5\, O/U 59.5\nRecords: MIA 12-2\, UTAH 13-0
 LOCATION:State Farm Stadium\, Glendale\, AZ
 END:VEVENT
 BEGIN:VEVENT
@@ -621,10 +619,10 @@ UID:espn-cfb-401874320@nfl-calendars
 DTSTAMP:20270101T170000Z
 DTSTART:20270101T170000Z
 DTEND:20270101T203000Z
-SUMMARY:CFP Quarterfinal (Goodyear Cotton Bowl): TBD vs #3 ND
-DESCRIPTION:TBD at Notre Dame Fighting Irish\nWhy it's here: College Footba
- ll Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\nTV: TNT\nReco
- rds: ND 11-1
+SUMMARY:CFP Quarterfinal (Goodyear Cotton Bowl): #11 IOWA vs #3 ND
+DESCRIPTION:Iowa Hawkeyes at Notre Dame Fighting Irish\nWhy it's here: Coll
+ ege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\nTV:
+  TNT\nLine: ND -10\, O/U 43.5\nRecords: IOWA 11-2\, ND 11-1
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -635,7 +633,7 @@ DTEND:20270102T003000Z
 SUMMARY:CFP Quarterfinal (Chick-fil-A Peach Bowl): #8 BYU vs #1 UGA
 DESCRIPTION:BYU Cougars at Georgia Bulldogs\nWhy it's here: College Footbal
  l Playoff Quarterfinal at the Chick-fil-A Peach Bowl\; Top-10 matchup\nTV:
-  ABC\, ESPN\nLine: UGA -17.5\, O/U 48.5\nRecords: BYU 11-2\, UGA 12-1
+  ABC\, ESPN\nLine: UGA -17.5\, O/U 49.5\nRecords: BYU 11-2\, UGA 12-1
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
 END:VEVENT
 BEGIN:VEVENT
@@ -643,10 +641,11 @@ UID:espn-cfb-401874321@nfl-calendars
 DTSTAMP:20270102T010000Z
 DTSTART:20270102T010000Z
 DTEND:20270102T043000Z
-SUMMARY:CFP Quarterfinal (Rose Bowl): TBD vs #4 WAKE
-DESCRIPTION:TBD at Wake Forest Demon Deacons\nWhy it's here: College Footba
- ll Playoff Quarterfinal at the Rose Bowl Presented by Prudential\nTV: ESPN
- \nRecords: WAKE 12-1
+SUMMARY:CFP Quarterfinal (Rose Bowl): #5 TEX vs #4 WAKE
+DESCRIPTION:Texas Longhorns at Wake Forest Demon Deacons\nWhy it's here: Co
+ llege Football Playoff Quarterfinal at the Rose Bowl Presented by Prudenti
+ al\; Top-10 matchup\nTV: ESPN\nLine: TEX -3.5\, O/U 51.5\nRecords: TEX 11-
+ 3\, WAKE 12-1
 LOCATION:Rose Bowl\, Pasadena\, CA
 END:VEVENT
 BEGIN:VEVENT

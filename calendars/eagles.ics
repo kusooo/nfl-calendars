@@ -371,9 +371,10 @@ UID:espn-401873125@nfl-calendars
 DTSTAMP:20261219T220000Z
 DTSTART:20261219T220000Z
 DTEND:20261220T013000Z
-SUMMARY:SEA @ PHI
-DESCRIPTION:Seattle Seahawks at Philadelphia Eagles\nWeek 15\nTV: Fox\nLine
- : SEA -11.5\, O/U 39.5\nRecords: SEA 8-5\, PHI 4-9
+SUMMARY:SEA 25 @ PHI 17 (Final)
+DESCRIPTION:Final: Eagles 17\, Seahawks 25 (L)\nEagles record: 4-10\nNext: 
+ vs Houston Texans\, Thu Dec 24\, 8:15 PM ET (Prime Video)\n\nSeattle Seaha
+ wks at Philadelphia Eagles\nWeek 15\nTV: Fox
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -383,7 +384,7 @@ DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
 SUMMARY:HOU @ PHI
 DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nLine: HOU -6.5\, O/U 41.5\nRecords: HOU 5-8\, PHI 4-9
+ \nLine: HOU -8.5\, O/U 39.5\nRecords: HOU 5-8\, PHI 4-10
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +394,7 @@ DTSTART:20270104T012000Z
 DTEND:20270104T045000Z
 SUMMARY:PHI @ SF
 DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nWeek 17\nTV: NBC\nR
- ecords: PHI 4-9\, SF 13-1
+ ecords: PHI 4-10\, SF 13-1
 LOCATION:Levi's Stadium\, Santa Clara\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -403,8 +404,8 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:PHI @ NYG (time TBD)
 DESCRIPTION:Philadelphia Eagles at New York Giants\nWeek 18\nFlex Game: 1/9
-  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-9\, NYG 7-5-1\nKickoff 
- time TBD
+  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-10\, NYG 7-5-1\nKickoff
+  time TBD
 LOCATION:MetLife Stadium\, East Rutherford\, NJ
 END:VEVENT
 END:VCALENDAR
