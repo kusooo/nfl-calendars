@@ -384,7 +384,7 @@ DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
 SUMMARY:HOU @ PHI
 DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nLine: HOU -8.5\, O/U 39.5\nRecords: HOU 5-8\, PHI 4-10
+ \nLine: HOU -8.5\, O/U 37.5\nRecords: HOU 5-9\, PHI 4-10
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +404,7 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:PHI @ NYG (time TBD)
 DESCRIPTION:Philadelphia Eagles at New York Giants\nWeek 18\nFlex Game: 1/9
-  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-10\, NYG 7-5-1\nKickoff
+  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-10\, NYG 8-5-1\nKickoff
   time TBD
 LOCATION:MetLife Stadium\, East Rutherford\, NJ
 END:VEVENT

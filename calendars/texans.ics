@@ -380,10 +380,10 @@ UID:espn-401873132@nfl-calendars
 DTSTAMP:20261220T180000Z
 DTSTART:20261220T180000Z
 DTEND:20261220T213000Z
-SUMMARY:JAX @ HOU
-DESCRIPTION:Jacksonville Jaguars at Houston Texans\nWeek 15\nDivision game 
- (AFC South)\nTV: CBS\nLine: HOU -3.5\, O/U 40.5\nRecords: JAX 9-4\, HOU 5-
- 8
+SUMMARY:JAX 16 @ HOU 10 (Final)
+DESCRIPTION:Final: Texans 10\, Jaguars 16 (L)\nTexans record: 5-9\nNext: @ 
+ Philadelphia Eagles\, Thu Dec 24\, 8:15 PM ET (Prime Video)\n\nJacksonvill
+ e Jaguars at Houston Texans\nWeek 15\nDivision game (AFC South)\nTV: CBS
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -393,7 +393,7 @@ DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
 SUMMARY:HOU @ PHI
 DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nLine: HOU -8.5\, O/U 39.5\nRecords: HOU 5-8\, PHI 4-10
+ \nLine: HOU -8.5\, O/U 37.5\nRecords: HOU 5-9\, PHI 4-10
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -403,7 +403,7 @@ DTSTART:20270105T011500Z
 DTEND:20270105T044500Z
 SUMMARY:HOU @ GB
 DESCRIPTION:Houston Texans at Green Bay Packers\nWeek 17\nTV: ESPN\nRecords
- : HOU 5-8\, GB 7-6
+ : HOU 5-9\, GB 8-6
 LOCATION:Lambeau Field\, Green Bay\, WI
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +413,7 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:TEN @ HOU (time TBD)
 DESCRIPTION:Tennessee Titans at Houston Texans\nWeek 18\nFlex Game: 1/9 or 
- 1/10\nDivision game (AFC South)\nRecords: TEN 2-11\, HOU 5-8\nKickoff time
+ 1/10\nDivision game (AFC South)\nRecords: TEN 3-11\, HOU 5-9\nKickoff time
   TBD
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
