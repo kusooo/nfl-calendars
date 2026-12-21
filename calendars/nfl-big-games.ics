@@ -974,9 +974,9 @@ UID:espn-401873138@nfl-calendars
 DTSTAMP:20261221T012000Z
 DTSTART:20261221T012000Z
 DTEND:20261221T045000Z
-SUMMARY:DET @ MIN
+SUMMARY:DET 27 @ MIN 24 (Final)
 DESCRIPTION:Detroit Lions at Minnesota Vikings\nWeek 15\nDivision game (NFC
-  North)\nTV: NBC\nLine: MIN -3.5\, O/U 46.5\nRecords: DET 10-3\, MIN 10-3
+  North)\nTV: NBC
 LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
@@ -996,7 +996,7 @@ DTSTART:20261225T180000Z
 DTEND:20261225T213000Z
 SUMMARY:GB @ CHI
 DESCRIPTION:Green Bay Packers at Chicago Bears\nWeek 16\nDivision game (NFC
-  North)\nTV: Netflix\nLine: CHI -4.5\, O/U 48.5\nRecords: GB 8-6\, CHI 11-
+  North)\nTV: Netflix\nLine: CHI -3.5\, O/U 48.5\nRecords: GB 8-6\, CHI 11-
  3
 LOCATION:Soldier Field\, Chicago\, IL
 END:VEVENT
@@ -1007,7 +1007,7 @@ DTSTART:20261225T213000Z
 DTEND:20261226T010000Z
 SUMMARY:BUF @ DEN
 DESCRIPTION:Buffalo Bills at Denver Broncos\nWeek 16\nTV: Netflix\nLine: BU
- F -3\, O/U 49.5\nRecords: BUF 12-2\, DEN 10-3
+ F -3\, O/U 50.5\nRecords: BUF 12-2\, DEN 11-3
 LOCATION:Empower Field at Mile High\, Denver\, CO
 END:VEVENT
 BEGIN:VEVENT
@@ -1017,7 +1017,7 @@ DTSTART:20261226T011500Z
 DTEND:20261226T044500Z
 SUMMARY:LAR @ SEA
 DESCRIPTION:Los Angeles Rams at Seattle Seahawks\nWeek 16\nDivision game (N
- FC West)\nTV: Fox\nLine: SEA -4.5\, O/U 41.5\nRecords: LAR 8-6\, SEA 9-5
+ FC West)\nTV: Fox\nLine: SEA -4.5\, O/U 40.5\nRecords: LAR 8-6\, SEA 9-5
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
@@ -1027,7 +1027,7 @@ DTSTART:20261227T010000Z
 DTEND:20261227T043000Z
 SUMMARY:WSH @ MIN
 DESCRIPTION:Washington Commanders at Minnesota Vikings\nWeek 16\nTV: NFL Ne
- t\nLine: MIN -7\, O/U 42.5\nRecords: WSH 6-7-1\, MIN 10-3
+ t\nLine: MIN -6.5\, O/U 42.5\nRecords: WSH 6-7-1\, MIN 10-4
 LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
@@ -1047,7 +1047,7 @@ DTSTART:20261229T011500Z
 DTEND:20261229T044500Z
 SUMMARY:NYG @ DET
 DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC\nLine
- : DET -6.5\, O/U 49.5\nRecords: NYG 8-5-1\, DET 10-3
+ : DET -6.5\, O/U 49.5\nRecords: NYG 8-5-1\, DET 11-3
 LOCATION:Ford Field\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
