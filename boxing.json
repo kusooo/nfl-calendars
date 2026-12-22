@@ -135,7 +135,7 @@
    "strDescriptionEN": "WBA number-one ranked heavyweight contender Jarrell Miller faces 2016 Olympic gold medallist Tony Yoka in the headline bout of The Showdown II in Accra, Ghana. Miller looks to strengthen his world title credentials following his victory over Lenier Pero, while Yoka aims to revive his championship ambitions with a statement win. The undercard features former world champion Charlie Edwards against unbeaten Ghanaian prospect Theo Allotey.",
    "strEvent": "Jarrell Miller vs Tony Yoka",
    "strPostponed": "no",
-   "strStatus": "NS",
+   "strStatus": "FT",
    "strTime": "15:00:00",
    "strTimestamp": "2026-12-20T15:00:00",
    "strVenue": ""
@@ -197,5 +197,5 @@
    "strVenue": "Tokyo Dome"
   }
  },
- "fetched_at": "2026-12-21T12:09:06+00:00"
+ "fetched_at": "2026-12-22T11:55:07+00:00"
 }

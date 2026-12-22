@@ -884,9 +884,9 @@ UID:espn-401873139@nfl-calendars
 DTSTAMP:20261222T011500Z
 DTSTART:20261222T011500Z
 DTEND:20261222T044500Z
-SUMMARY:NE @ KC
+SUMMARY:NE 23 @ KC 20 (Final)
 DESCRIPTION:New England Patriots at Kansas City Chiefs\nWeek 15\nTV: ESPN\,
-  ABC\nLine: KC -10.5\, O/U 36.5\nRecords: NE 7-6\, KC 9-4
+  ABC
 LOCATION:Arrowhead Stadium\, Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
@@ -907,7 +907,7 @@ DTSTART:20261225T213000Z
 DTEND:20261226T010000Z
 SUMMARY:BUF @ DEN
 DESCRIPTION:Buffalo Bills at Denver Broncos\nWeek 16\nTV: Netflix\nLine: BU
- F -3\, O/U 52.5\nRecords: BUF 12-2\, DEN 11-3
+ F -3\, O/U 51.5\nRecords: BUF 12-2\, DEN 11-3
 LOCATION:Empower Field at Mile High\, Denver\, CO
 END:VEVENT
 BEGIN:VEVENT
@@ -937,7 +937,7 @@ DTSTART:20261228T012000Z
 DTEND:20261228T045000Z
 SUMMARY:JAX @ DAL
 DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nLine:
-  JAX -4.5\, O/U 53.5\nRecords: JAX 10-4\, DAL 5-9
+  JAX -3.5\, O/U 53.5\nRecords: JAX 10-4\, DAL 5-9
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
