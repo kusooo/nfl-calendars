@@ -393,8 +393,8 @@ DTSTAMP:20270103T212500Z
 DTSTART:20270103T212500Z
 DTEND:20270104T005500Z
 SUMMARY:PHI @ SF
-DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nWeek 17\nTV: Fox\nR
- ecords: PHI 4-10\, SF 13-1
+DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nWeek 17\nTV: Fox\nL
+ ine: SF -16.5\, O/U 46.5\nRecords: PHI 4-10\, SF 13-1
 LOCATION:Levi's Stadium\, Santa Clara\, CA
 END:VEVENT
 BEGIN:VEVENT

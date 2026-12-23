@@ -896,7 +896,7 @@ DTSTART:20261225T180000Z
 DTEND:20261225T213000Z
 SUMMARY:GB @ CHI
 DESCRIPTION:Green Bay Packers at Chicago Bears\nWeek 16\nDivision game (NFC
-  North)\nTV: Netflix\nLine: CHI -3.5\, O/U 49.5\nRecords: GB 8-6\, CHI 11-
+  North)\nTV: Netflix\nLine: CHI -3.5\, O/U 48.5\nRecords: GB 8-6\, CHI 11-
  3
 LOCATION:Soldier Field\, Chicago\, IL
 END:VEVENT
@@ -957,7 +957,8 @@ DTSTART:20270101T011500Z
 DTEND:20270101T044500Z
 SUMMARY:BAL @ CIN
 DESCRIPTION:Baltimore Ravens at Cincinnati Bengals\nWeek 17\nDivision game 
- (AFC North)\nTV: Prime Video\nRecords: BAL 4-9-1\, CIN 9-5
+ (AFC North)\nTV: Prime Video\nLine: CIN -7\, O/U 50.5\nRecords: BAL 4-9-1\
+ , CIN 9-5
 LOCATION:Paycor Stadium\, Cincinnati\, OH
 END:VEVENT
 BEGIN:VEVENT
@@ -967,7 +968,8 @@ DTSTART:20270103T010000Z
 DTEND:20270103T043000Z
 SUMMARY:KC @ LAC
 DESCRIPTION:Kansas City Chiefs at Los Angeles Chargers\nWeek 17\nDivision g
- ame (AFC West)\nTV: Peacock\nRecords: KC 9-5\, LAC 2-12
+ ame (AFC West)\nTV: Peacock\nLine: KC -7.5\, O/U 45.5\nRecords: KC 9-5\, L
+ AC 2-12
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -976,8 +978,8 @@ DTSTAMP:20270104T012000Z
 DTSTART:20270104T012000Z
 DTEND:20270104T045000Z
 SUMMARY:DEN @ NE
-DESCRIPTION:Denver Broncos at New England Patriots\nWeek 17\nTV: NBC\nRecor
- ds: DEN 11-3\, NE 8-6
+DESCRIPTION:Denver Broncos at New England Patriots\nWeek 17\nTV: NBC\nLine:
+  DEN -3.5\, O/U 39.5\nRecords: DEN 11-3\, NE 8-6
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 END:VCALENDAR

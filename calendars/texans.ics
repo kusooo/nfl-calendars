@@ -402,8 +402,8 @@ DTSTAMP:20270105T011500Z
 DTSTART:20270105T011500Z
 DTEND:20270105T044500Z
 SUMMARY:HOU @ GB
-DESCRIPTION:Houston Texans at Green Bay Packers\nWeek 17\nTV: ESPN\nRecords
- : HOU 5-9\, GB 8-6
+DESCRIPTION:Houston Texans at Green Bay Packers\nWeek 17\nTV: ESPN\nLine: G
+ B -4.5\, O/U 46.5\nRecords: HOU 5-9\, GB 8-6
 LOCATION:Lambeau Field\, Green Bay\, WI
 END:VEVENT
 BEGIN:VEVENT
