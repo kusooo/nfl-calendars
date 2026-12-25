@@ -391,9 +391,10 @@ UID:espn-401873140@nfl-calendars
 DTSTAMP:20261225T011500Z
 DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
-SUMMARY:HOU @ PHI
-DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nLine: HOU -6.5\, O/U 35.5\nRecords: HOU 5-9\, PHI 4-10
+SUMMARY:HOU 17 @ PHI 13 (Final)
+DESCRIPTION:Final: Texans 17\, Eagles 13 (W)\nTexans record: 6-9\nNext: @ G
+ reen Bay Packers\, Mon Jan 4\, 8:15 PM ET (ESPN)\n\nHouston Texans at Phil
+ adelphia Eagles\nWeek 16\nTV: Prime Video
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -403,7 +404,7 @@ DTSTART:20270105T011500Z
 DTEND:20270105T044500Z
 SUMMARY:HOU @ GB
 DESCRIPTION:Houston Texans at Green Bay Packers\nWeek 17\nTV: ESPN\nLine: G
- B -4.5\, O/U 46.5\nRecords: HOU 5-9\, GB 8-6
+ B -4.5\, O/U 46.5\nRecords: HOU 6-9\, GB 8-6
 LOCATION:Lambeau Field\, Green Bay\, WI
 END:VEVENT
 BEGIN:VEVENT
@@ -413,7 +414,7 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:TEN @ HOU (time TBD)
 DESCRIPTION:Tennessee Titans at Houston Texans\nWeek 18\nFlex Game: 1/9 or 
- 1/10\nDivision game (AFC South)\nRecords: TEN 3-11\, HOU 5-9\nKickoff time
+ 1/10\nDivision game (AFC South)\nRecords: TEN 3-11\, HOU 6-9\nKickoff time
   TBD
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT

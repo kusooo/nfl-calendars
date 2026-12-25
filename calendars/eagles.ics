@@ -382,9 +382,10 @@ UID:espn-401873140@nfl-calendars
 DTSTAMP:20261225T011500Z
 DTSTART:20261225T011500Z
 DTEND:20261225T044500Z
-SUMMARY:HOU @ PHI
-DESCRIPTION:Houston Texans at Philadelphia Eagles\nWeek 16\nTV: Prime Video
- \nLine: HOU -6.5\, O/U 35.5\nRecords: HOU 5-9\, PHI 4-10
+SUMMARY:HOU 17 @ PHI 13 (Final)
+DESCRIPTION:Final: Eagles 13\, Texans 17 (L)\nEagles record: 4-11\nNext: @ 
+ San Francisco 49ers\, Sun Jan 3\, 4:25 PM ET (Fox)\n\nHouston Texans at Ph
+ iladelphia Eagles\nWeek 16\nTV: Prime Video
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -394,7 +395,7 @@ DTSTART:20270103T212500Z
 DTEND:20270104T005500Z
 SUMMARY:PHI @ SF
 DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nWeek 17\nTV: Fox\nL
- ine: SF -16.5\, O/U 46.5\nRecords: PHI 4-10\, SF 13-1
+ ine: SF -16.5\, O/U 46.5\nRecords: PHI 4-11\, SF 13-1
 LOCATION:Levi's Stadium\, Santa Clara\, CA
 END:VEVENT
 BEGIN:VEVENT
@@ -404,7 +405,7 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:PHI @ NYG (time TBD)
 DESCRIPTION:Philadelphia Eagles at New York Giants\nWeek 18\nFlex Game: 1/9
-  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-10\, NYG 8-5-1\nKickoff
+  or 1/10\nDivision game (NFC East)\nRecords: PHI 4-11\, NYG 8-5-1\nKickoff
   time TBD
 LOCATION:MetLife Stadium\, East Rutherford\, NJ
 END:VEVENT
