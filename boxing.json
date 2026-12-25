@@ -90,13 +90,13 @@
    "idEvent": "2646698",
    "strCity": "Dubai",
    "strCountry": "United Arab Emirates",
-   "strDescriptionEN": "Jake Paul returns to professional boxing against multiple-time kickboxing world champion Cédric Doumbé in a Christmas Eve crossover bout in Dubai. The co-main event features a rematch between Chantelle Cameron and Mikaela Mayer for three world championships, while former UFC stars Alistair Overeem and Jimi Manuwa meet in a heavyweight boxing contest.",
+   "strDescriptionEN": "Jake Paul returns to professional boxing against former GLORY kickboxing world champion Cédric Doumbé in a Christmas Eve crossover showdown at Coca-Cola Arena in Dubai. The co-main event features a rematch between Chantelle Cameron and Mikaela Mayer for the unified super welterweight world titles, while Dutch combat sports legends Alistair Overeem and Errol Zimmerman meet in a heavyweight boxing contest. The stacked card also features world title defences from Tamm Thibeault, Skye Nicolson, Mizuki Hiruta and Yokasta Valle.",
    "strEvent": "Jake Paul vs Cédric Doumbé",
    "strPostponed": "no",
-   "strStatus": "",
-   "strTime": "13:00:00",
-   "strTimestamp": "2026-12-24T13:00:00",
-   "strVenue": ""
+   "strStatus": "FT",
+   "strTime": "12:30:00",
+   "strTimestamp": "2026-12-24T12:30:00",
+   "strVenue": "Coca-Cola Arena"
   },
   "2646737": {
    "dateEvent": "2026-12-31",
@@ -197,5 +197,5 @@
    "strVenue": "Tokyo Dome"
   }
  },
- "fetched_at": "2026-12-24T17:30:46+00:00"
+ "fetched_at": "2026-12-25T17:28:21+00:00"
 }

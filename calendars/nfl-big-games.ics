@@ -1007,7 +1007,7 @@ DTSTART:20261225T213000Z
 DTEND:20261226T010000Z
 SUMMARY:BUF @ DEN
 DESCRIPTION:Buffalo Bills at Denver Broncos\nWeek 16\nTV: Netflix\nLine: BU
- F -3\, O/U 52.5\nRecords: BUF 12-2\, DEN 11-3
+ F -3\, O/U 53.5\nRecords: BUF 12-2\, DEN 11-3
 LOCATION:Empower Field at Mile High\, Denver\, CO
 END:VEVENT
 BEGIN:VEVENT
@@ -1037,7 +1037,7 @@ DTSTART:20261228T012000Z
 DTEND:20261228T045000Z
 SUMMARY:JAX @ DAL
 DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nLine:
-  JAX -3.5\, O/U 54.5\nRecords: JAX 10-4\, DAL 5-9
+  JAX -3.5\, O/U 55.5\nRecords: JAX 10-4\, DAL 5-9
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
