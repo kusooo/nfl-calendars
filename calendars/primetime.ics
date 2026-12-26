@@ -894,10 +894,9 @@ UID:espn-401873141@nfl-calendars
 DTSTAMP:20261225T180000Z
 DTSTART:20261225T180000Z
 DTEND:20261225T213000Z
-SUMMARY:GB @ CHI
+SUMMARY:GB 19 @ CHI 21 (Final)
 DESCRIPTION:Green Bay Packers at Chicago Bears\nWeek 16\nDivision game (NFC
-  North)\nTV: Netflix\nLine: CHI -3.5\, O/U 47.5\nRecords: GB 8-6\, CHI 11-
- 3
+  North)\nTV: Netflix
 LOCATION:Soldier Field\, Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
@@ -905,9 +904,8 @@ UID:espn-401873142@nfl-calendars
 DTSTAMP:20261225T213000Z
 DTSTART:20261225T213000Z
 DTEND:20261226T010000Z
-SUMMARY:BUF @ DEN
-DESCRIPTION:Buffalo Bills at Denver Broncos\nWeek 16\nTV: Netflix\nLine: BU
- F -3\, O/U 53.5\nRecords: BUF 12-2\, DEN 11-3
+SUMMARY:BUF 24 @ DEN 20 (Final)
+DESCRIPTION:Buffalo Bills at Denver Broncos\nWeek 16\nTV: Netflix
 LOCATION:Empower Field at Mile High\, Denver\, CO
 END:VEVENT
 BEGIN:VEVENT
@@ -915,9 +913,9 @@ UID:espn-401873143@nfl-calendars
 DTSTAMP:20261226T011500Z
 DTSTART:20261226T011500Z
 DTEND:20261226T044500Z
-SUMMARY:LAR @ SEA
+SUMMARY:LAR 13 @ SEA 20 (Final)
 DESCRIPTION:Los Angeles Rams at Seattle Seahawks\nWeek 16\nDivision game (N
- FC West)\nTV: Fox\nLine: SEA -3.5\, O/U 38.5\nRecords: LAR 8-6\, SEA 9-5
+ FC West)\nTV: Fox
 LOCATION:Lumen Field\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
@@ -979,7 +977,7 @@ DTSTART:20270104T012000Z
 DTEND:20270104T045000Z
 SUMMARY:DEN @ NE
 DESCRIPTION:Denver Broncos at New England Patriots\nWeek 17\nTV: NBC\nLine:
-  DEN -3.5\, O/U 39.5\nRecords: DEN 11-3\, NE 8-6
+  DEN -3\, O/U 39.5\nRecords: DEN 11-4\, NE 8-6
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 END:VCALENDAR
