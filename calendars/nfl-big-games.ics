@@ -1023,9 +1023,9 @@ UID:espn-401873147@nfl-calendars
 DTSTAMP:20261227T010000Z
 DTSTART:20261227T010000Z
 DTEND:20261227T043000Z
-SUMMARY:WSH @ MIN
+SUMMARY:WSH 17 @ MIN 10 (Final)
 DESCRIPTION:Washington Commanders at Minnesota Vikings\nWeek 16\nTV: NFL Ne
- t\nLine: MIN -7\, O/U 42.5\nRecords: WSH 6-7-1\, MIN 10-4
+ t
 LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
@@ -1035,7 +1035,7 @@ DTSTART:20261228T012000Z
 DTEND:20261228T045000Z
 SUMMARY:JAX @ DAL
 DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nLine:
-  JAX -3.5\, O/U 55.5\nRecords: JAX 10-4\, DAL 5-9
+  JAX -3\, O/U 55.5\nRecords: JAX 10-4\, DAL 5-9
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -1056,7 +1056,7 @@ DTEND:20270101T044500Z
 SUMMARY:BAL @ CIN
 DESCRIPTION:Baltimore Ravens at Cincinnati Bengals\nWeek 17\nDivision game 
  (AFC North)\nTV: Prime Video\nLine: CIN -7\, O/U 50.5\nRecords: BAL 4-9-1\
- , CIN 9-5
+ , CIN 10-5
 LOCATION:Paycor Stadium\, Cincinnati\, OH
 END:VEVENT
 BEGIN:VEVENT
