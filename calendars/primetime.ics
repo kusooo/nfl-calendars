@@ -944,7 +944,7 @@ DTSTART:20261229T011500Z
 DTEND:20261229T044500Z
 SUMMARY:NYG @ DET
 DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC\nLine
- : DET -6.5\, O/U 50.5\nRecords: NYG 8-5-1\, DET 11-3
+ : DET -7\, O/U 50.5\nRecords: NYG 8-5-1\, DET 11-3
 LOCATION:Ford Field\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
@@ -954,7 +954,7 @@ DTSTART:20270101T011500Z
 DTEND:20270101T044500Z
 SUMMARY:BAL @ CIN
 DESCRIPTION:Baltimore Ravens at Cincinnati Bengals\nWeek 17\nDivision game 
- (AFC North)\nTV: Prime Video\nLine: CIN -8.5\, O/U 51.5\nRecords: BAL 5-9-
+ (AFC North)\nTV: Prime Video\nLine: CIN -7.5\, O/U 51.5\nRecords: BAL 5-9-
  1\, CIN 10-5
 LOCATION:Paycor Stadium\, Cincinnati\, OH
 END:VEVENT
@@ -965,8 +965,8 @@ DTSTART:20270103T010000Z
 DTEND:20270103T043000Z
 SUMMARY:KC @ LAC
 DESCRIPTION:Kansas City Chiefs at Los Angeles Chargers\nWeek 17\nDivision g
- ame (AFC West)\nTV: Peacock\nLine: KC -7.5\, O/U 43.5\nRecords: KC 10-5\, 
- LAC 3-12
+ ame (AFC West)\nTV: Peacock\nLine: KC -7\, O/U 43.5\nRecords: KC 10-5\, LA
+ C 3-12
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
 BEGIN:VEVENT
