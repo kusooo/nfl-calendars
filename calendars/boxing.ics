@@ -67,6 +67,21 @@ DESCRIPTION:Start time is for the card\; the main event usually starts 2-3
 LOCATION:Coca-Cola Arena\, Dubai\, United Arab Emirates
 END:VEVENT
 BEGIN:VEVENT
+UID:tsdb-boxing-2939797@nfl-calendars
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T000000Z
+DTEND:20270109T040000Z
+SUMMARY:Amanda Serrano vs Skye Falzon
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.\n\nSeven-division world champion Amanda Serrano will make her
+  final professional appearance against Australia's Skye Falzon in San Juan
+ \, Puerto Rico. Serrano will defend her unified WBA and WBO featherweight 
+ titles over 12 three-minute rounds while attempting to break the all-time 
+ women's boxing knockout record. The historic farewell event features four 
+ world championship bouts.
+LOCATION:San Juan\, Puerto Rico
+END:VEVENT
+BEGIN:VEVENT
 UID:tsdb-boxing-2647013@nfl-calendars
 DTSTAMP:20270130T000000Z
 DTSTART:20270130T000000Z
@@ -77,6 +92,36 @@ DESCRIPTION:Start time is for the card\; the main event usually starts 2-3
 LOCATION:Co-op Live\, Manchester\, Lancashire\, England\, United Kingdom
 END:VEVENT
 BEGIN:VEVENT
+UID:tsdb-boxing-2939800@nfl-calendars
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T000000Z
+DTEND:20270206T040000Z
+SUMMARY:Ryan Garcia vs Teofimo Lopez
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.
+LOCATION:Las Vegas\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2939802@nfl-calendars
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T000000Z
+DTEND:20270206T040000Z
+SUMMARY:Moses Itauma vs Arslanbek Makhmudov
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.
+LOCATION:London\, United Kingdom
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2939801@nfl-calendars
+DTSTAMP:20270214T000000Z
+DTSTART:20270214T000000Z
+DTEND:20270214T040000Z
+SUMMARY:Junto Nakatani vs Ramon Cardenas
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.
+LOCATION:Tokyo\, Japan
+END:VEVENT
+BEGIN:VEVENT
 UID:tsdb-boxing-2647014@nfl-calendars
 DTSTAMP:20270227T000000Z
 DTSTART:20270227T000000Z
@@ -85,6 +130,16 @@ SUMMARY:Jaron Ennis vs Josh Kelly
 DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
  hours later.
 LOCATION:State Farm Arena\, Atlanta\, Georgia\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-boxing-2939803@nfl-calendars
+DTSTAMP:20270306T000000Z
+DTSTART:20270306T000000Z
+DTEND:20270306T040000Z
+SUMMARY:Chris Eubank Jr vs Kell Brook
+DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
+ hours later.
+LOCATION:Manchester\, United Kingdom
 END:VEVENT
 BEGIN:VEVENT
 UID:tsdb-boxing-2649990@nfl-calendars
