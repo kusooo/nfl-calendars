@@ -933,9 +933,8 @@ UID:espn-401873154@nfl-calendars
 DTSTAMP:20261228T012000Z
 DTSTART:20261228T012000Z
 DTEND:20261228T045000Z
-SUMMARY:JAX @ DAL
-DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nLine:
-  JAX -3\, O/U 56.5\nRecords: JAX 10-4\, DAL 5-9
+SUMMARY:JAX 30 @ DAL 24 (Final)
+DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -945,7 +944,7 @@ DTSTART:20261229T011500Z
 DTEND:20261229T044500Z
 SUMMARY:NYG @ DET
 DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC\nLine
- : DET -6\, O/U 50.5\nRecords: NYG 8-5-1\, DET 11-3
+ : DET -6.5\, O/U 50.5\nRecords: NYG 8-5-1\, DET 11-3
 LOCATION:Ford Field\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
@@ -955,8 +954,8 @@ DTSTART:20270101T011500Z
 DTEND:20270101T044500Z
 SUMMARY:BAL @ CIN
 DESCRIPTION:Baltimore Ravens at Cincinnati Bengals\nWeek 17\nDivision game 
- (AFC North)\nTV: Prime Video\nLine: CIN -7\, O/U 50.5\nRecords: BAL 5-9-1\
- , CIN 10-5
+ (AFC North)\nTV: Prime Video\nLine: CIN -7.5\, O/U 51.5\nRecords: BAL 5-9-
+ 1\, CIN 10-5
 LOCATION:Paycor Stadium\, Cincinnati\, OH
 END:VEVENT
 BEGIN:VEVENT
@@ -966,7 +965,7 @@ DTSTART:20270103T010000Z
 DTEND:20270103T043000Z
 SUMMARY:KC @ LAC
 DESCRIPTION:Kansas City Chiefs at Los Angeles Chargers\nWeek 17\nDivision g
- ame (AFC West)\nTV: Peacock\nLine: KC -7.5\, O/U 45.5\nRecords: KC 10-5\, 
+ ame (AFC West)\nTV: Peacock\nLine: KC -7.5\, O/U 44.5\nRecords: KC 10-5\, 
  LAC 3-12
 LOCATION:SoFi Stadium\, Inglewood\, CA
 END:VEVENT
@@ -977,7 +976,7 @@ DTSTART:20270104T012000Z
 DTEND:20270104T045000Z
 SUMMARY:DEN @ NE
 DESCRIPTION:Denver Broncos at New England Patriots\nWeek 17\nTV: NBC\nLine:
-  DEN -3.5\, O/U 38.5\nRecords: DEN 11-4\, NE 8-7
+  DEN -3\, O/U 38.5\nRecords: DEN 11-4\, NE 8-7
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 END:VCALENDAR
