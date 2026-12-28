@@ -404,7 +404,7 @@ DTSTART:20270105T011500Z
 DTEND:20270105T044500Z
 SUMMARY:HOU @ GB
 DESCRIPTION:Houston Texans at Green Bay Packers\nWeek 17\nTV: ESPN\nLine: G
- B -4.5\, O/U 46.5\nRecords: HOU 6-9\, GB 8-7
+ B -4.5\, O/U 45.5\nRecords: HOU 6-9\, GB 8-7
 LOCATION:Lambeau Field\, Green Bay\, WI
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +414,7 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:TEN @ HOU (time TBD)
 DESCRIPTION:Tennessee Titans at Houston Texans\nWeek 18\nFlex Game: 1/9 or 
- 1/10\nDivision game (AFC South)\nRecords: TEN 3-11\, HOU 6-9\nKickoff time
+ 1/10\nDivision game (AFC South)\nRecords: TEN 3-12\, HOU 6-9\nKickoff time
   TBD
 LOCATION:Reliant Stadium\, Houston\, TX
 END:VEVENT
