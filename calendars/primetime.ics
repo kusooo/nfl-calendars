@@ -942,9 +942,8 @@ UID:espn-401873155@nfl-calendars
 DTSTAMP:20261229T011500Z
 DTSTART:20261229T011500Z
 DTEND:20261229T044500Z
-SUMMARY:NYG @ DET
-DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC\nLine
- : DET -7\, O/U 50.5\nRecords: NYG 8-5-1\, DET 11-3
+SUMMARY:NYG 10 @ DET 17 (Final)
+DESCRIPTION:New York Giants at Detroit Lions\nWeek 16\nTV: ESPN\, ABC
 LOCATION:Ford Field\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
@@ -954,7 +953,7 @@ DTSTART:20270101T011500Z
 DTEND:20270101T044500Z
 SUMMARY:BAL @ CIN
 DESCRIPTION:Baltimore Ravens at Cincinnati Bengals\nWeek 17\nDivision game 
- (AFC North)\nTV: Prime Video\nLine: CIN -7.5\, O/U 51.5\nRecords: BAL 5-9-
+ (AFC North)\nTV: Prime Video\nLine: CIN -8.5\, O/U 51.5\nRecords: BAL 5-9-
  1\, CIN 10-5
 LOCATION:Paycor Stadium\, Cincinnati\, OH
 END:VEVENT

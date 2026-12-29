@@ -210,20 +210,6 @@
    "strTimestamp": "2027-01-09T00:00:00",
    "strVenue": ""
   },
-  "2939798": {
-   "dateEvent": "2027-01-11",
-   "dateEventLocal": "2027-01-11",
-   "idEvent": "2939798",
-   "strCity": "Tokyo",
-   "strCountry": "Japan",
-   "strDescriptionEN": null,
-   "strEvent": "Shokichi Iwata vs Rene Santiago",
-   "strPostponed": "no",
-   "strStatus": null,
-   "strTime": "00:00:00",
-   "strTimestamp": "2027-01-11T00:00:00",
-   "strVenue": ""
-  },
   "2939799": {
    "dateEvent": "2027-01-23",
    "dateEventLocal": "2027-01-23",
@@ -293,7 +279,21 @@
    "strTime": "00:00:00",
    "strTimestamp": "2027-03-06T00:00:00",
    "strVenue": ""
+  },
+  "2941006": {
+   "dateEvent": "2027-02-20",
+   "dateEventLocal": "2027-02-20",
+   "idEvent": "2941006",
+   "strCity": "El Paso",
+   "strCountry": "United States",
+   "strDescriptionEN": null,
+   "strEvent": "Caroline Dubois vs Stephanie Han",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-02-20T00:00:00",
+   "strVenue": "GECU Arena at the Don Haskins Center"
   }
  },
- "fetched_at": "2026-12-28T13:32:37+00:00"
+ "fetched_at": "2026-12-29T12:54:47+00:00"
 }
