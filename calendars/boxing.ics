@@ -68,9 +68,9 @@ LOCATION:Coca-Cola Arena\, Dubai\, United Arab Emirates
 END:VEVENT
 BEGIN:VEVENT
 UID:tsdb-boxing-2939797@nfl-calendars
-DTSTAMP:20270109T000000Z
-DTSTART:20270109T000000Z
-DTEND:20270109T040000Z
+DTSTAMP:20270109T211500Z
+DTSTART:20270109T211500Z
+DTEND:20270110T011500Z
 SUMMARY:Amanda Serrano vs Skye Falzon
 DESCRIPTION:Start time is for the card\; the main event usually starts 2-3 
  hours later.\n\nSeven-division world champion Amanda Serrano will make her

@@ -206,8 +206,8 @@
    "strEvent": "Amanda Serrano vs Skye Falzon",
    "strPostponed": "no",
    "strStatus": "",
-   "strTime": "00:00:00",
-   "strTimestamp": "2027-01-09T00:00:00",
+   "strTime": "21:15:00",
+   "strTimestamp": "2027-01-09T21:15:00",
    "strVenue": ""
   },
   "2939799": {
@@ -293,7 +293,49 @@
    "strTime": "00:00:00",
    "strTimestamp": "2027-02-20T00:00:00",
    "strVenue": "GECU Arena at the Don Haskins Center"
+  },
+  "2941533": {
+   "dateEvent": "2027-01-30",
+   "dateEventLocal": "2027-01-30",
+   "idEvent": "2941533",
+   "strCity": "Las Vegas, Nevada",
+   "strCountry": "United States",
+   "strDescriptionEN": null,
+   "strEvent": "Lindolfo Delgado vs Arthur Biyarslanov",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-01-30T00:00:00",
+   "strVenue": "Bleaulive Theatre"
+  },
+  "2941534": {
+   "dateEvent": "2027-02-05",
+   "dateEventLocal": "2027-02-05",
+   "idEvent": "2941534",
+   "strCity": "Atlantic City, New Jersey",
+   "strCountry": "United States",
+   "strDescriptionEN": null,
+   "strEvent": "Zuffa Boxing 16 Hitchins vs Rodriguez",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-02-05T00:00:00",
+   "strVenue": "Borgata Hotel"
+  },
+  "2941535": {
+   "dateEvent": "2027-01-03",
+   "dateEventLocal": "2027-01-03",
+   "idEvent": "2941535",
+   "strCity": "Hollywood, Florida",
+   "strCountry": "United States",
+   "strDescriptionEN": null,
+   "strEvent": "Armando Martinez Jr vs Eridson Garcia",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-01-03T00:00:00",
+   "strVenue": "Seminole Hard Rock Hotel & Casino Hollywood"
   }
  },
- "fetched_at": "2026-12-29T12:54:47+00:00"
+ "fetched_at": "2026-12-30T23:11:42+00:00"
 }

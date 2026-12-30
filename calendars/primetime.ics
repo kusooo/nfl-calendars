@@ -953,8 +953,8 @@ DTSTART:20270101T011500Z
 DTEND:20270101T044500Z
 SUMMARY:BAL @ CIN
 DESCRIPTION:Baltimore Ravens at Cincinnati Bengals\nWeek 17\nDivision game 
- (AFC North)\nTV: Prime Video\nLine: CIN -8.5\, O/U 51.5\nRecords: BAL 5-9-
- 1\, CIN 10-5
+ (AFC North)\nTV: Prime Video\nLine: CIN -11.5\, O/U 51.5\nRecords: BAL 5-9
+ -1\, CIN 10-5
 LOCATION:Paycor Stadium\, Cincinnati\, OH
 END:VEVENT
 BEGIN:VEVENT
@@ -975,7 +975,7 @@ DTSTART:20270104T012000Z
 DTEND:20270104T045000Z
 SUMMARY:DEN @ NE
 DESCRIPTION:Denver Broncos at New England Patriots\nWeek 17\nTV: NBC\nLine:
-  DEN -3\, O/U 38.5\nRecords: DEN 11-4\, NE 8-7
+  DEN -2.5\, O/U 38.5\nRecords: DEN 11-4\, NE 8-7
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 END:VCALENDAR
