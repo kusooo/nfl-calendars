@@ -608,10 +608,10 @@ UID:espn-cfb-401874299@nfl-calendars
 DTSTAMP:20261231T003000Z
 DTSTART:20261231T003000Z
 DTEND:20261231T040000Z
-SUMMARY:CFP Quarterfinal (Vrbo Fiesta Bowl): #7 MIA vs #2 UTAH
+SUMMARY:CFP Quarterfinal (Vrbo Fiesta Bowl): #7 MIA 18 vs #2 UTAH 35 (Final
+ )
 DESCRIPTION:Miami Hurricanes at Utah Utes\nWhy it's here: College Football 
- Playoff Quarterfinal at the Vrbo Fiesta Bowl\; Top-10 matchup\nTV: TNT\nLi
- ne: UTAH -1.5\, O/U 60.5\nRecords: MIA 12-2\, UTAH 13-0
+ Playoff Quarterfinal at the Vrbo Fiesta Bowl\; Top-10 matchup\nTV: TNT
 LOCATION:State Farm Stadium\, Glendale\, AZ
 END:VEVENT
 BEGIN:VEVENT
@@ -622,7 +622,7 @@ DTEND:20270101T203000Z
 SUMMARY:CFP Quarterfinal (Goodyear Cotton Bowl): #11 IOWA vs #3 ND
 DESCRIPTION:Iowa Hawkeyes at Notre Dame Fighting Irish\nWhy it's here: Coll
  ege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\nTV:
-  TNT\nLine: ND -10\, O/U 43.5\nRecords: IOWA 11-2\, ND 11-1
+  TNT\nLine: ND -10.5\, O/U 43.5\nRecords: IOWA 11-2\, ND 11-1
 LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -664,9 +664,9 @@ UID:espn-cfb-401874301@nfl-calendars
 DTSTAMP:20270116T003000Z
 DTSTART:20270116T003000Z
 DTEND:20270116T040000Z
-SUMMARY:CFP Semifinal (Allstate Sugar Bowl): TBD vs TBD
-DESCRIPTION:TBD at TBD\nWhy it's here: College Football Playoff Semifinal a
- t the Allstate Sugar Bowl\nTV: ABC\, ESPN
+SUMMARY:CFP Semifinal (Allstate Sugar Bowl): TBD vs #2 UTAH
+DESCRIPTION:TBD at Utah Utes\nWhy it's here: College Football Playoff Semif
+ inal at the Allstate Sugar Bowl\nTV: ABC\, ESPN\nRecords: UTAH 14-0
 LOCATION:Caesars Superdome\, New Orleans\, LA
 END:VEVENT
 BEGIN:VEVENT
