@@ -107,7 +107,7 @@
    "strDescriptionEN": "Four-division world champion Kazuto Ioka headlines U-NEXT's New Year's Eve boxing event in Tokyo as he continues his career at bantamweight. The card also features an intriguing clash between undefeated fighters Daiya Kira and Juan Carlos Vargas for the vacant WBA flyweight world title, alongside former world champion Daigo Higa's comeback bout.",
    "strEvent": "U-Next Boxing 8",
    "strPostponed": "no",
-   "strStatus": "",
+   "strStatus": "FT",
    "strTime": "05:00:00",
    "strTimestamp": "2026-12-31T05:00:00",
    "strVenue": ""
@@ -328,14 +328,70 @@
    "idEvent": "2941535",
    "strCity": "Hollywood, Florida",
    "strCountry": "United States",
-   "strDescriptionEN": null,
+   "strDescriptionEN": "",
    "strEvent": "Armando Martinez Jr vs Eridson Garcia",
+   "strPostponed": "no",
+   "strStatus": "",
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-01-03T00:00:00",
+   "strVenue": "Seminole Hard Rock Hotel & Casino"
+  },
+  "2943923": {
+   "dateEvent": "2027-01-16",
+   "dateEventLocal": "2027-01-16",
+   "idEvent": "2943923",
+   "strCity": "Liverpool",
+   "strCountry": "England",
+   "strDescriptionEN": null,
+   "strEvent": "Molly McCann vs Chloe Watson",
    "strPostponed": "no",
    "strStatus": null,
    "strTime": "00:00:00",
-   "strTimestamp": "2027-01-03T00:00:00",
-   "strVenue": "Seminole Hard Rock Hotel & Casino Hollywood"
+   "strTimestamp": "2027-01-16T00:00:00",
+   "strVenue": "Echo Arena"
+  },
+  "2943924": {
+   "dateEvent": "2027-01-28",
+   "dateEventLocal": "2027-01-28",
+   "idEvent": "2943924",
+   "strCity": "Montreal",
+   "strCountry": "Canada",
+   "strDescriptionEN": null,
+   "strEvent": "Imam Khataev vs Manuel Gallegos",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-01-28T00:00:00",
+   "strVenue": "Cabaret du Casino de Montreal"
+  },
+  "2943925": {
+   "dateEvent": "2027-02-05",
+   "dateEventLocal": "2027-02-05",
+   "idEvent": "2943925",
+   "strCity": "Tucson, Arizona",
+   "strCountry": "United States",
+   "strDescriptionEN": null,
+   "strEvent": "Oshae Jones vs Femke Hermans",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-02-05T00:00:00",
+   "strVenue": "Casino Del Sol"
+  },
+  "2943926": {
+   "dateEvent": "2027-02-05",
+   "dateEventLocal": "2027-02-05",
+   "idEvent": "2943926",
+   "strCity": "Brighton",
+   "strCountry": "England",
+   "strDescriptionEN": null,
+   "strEvent": "Harlem Eubank vs Greg Outlaw",
+   "strPostponed": "no",
+   "strStatus": null,
+   "strTime": "00:00:00",
+   "strTimestamp": "2027-02-05T00:00:00",
+   "strVenue": "Brighton Centre"
   }
  },
- "fetched_at": "2026-12-30T23:11:42+00:00"
+ "fetched_at": "2027-01-01T13:02:45+00:00"
 }
